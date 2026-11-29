@@ -701,6 +701,20 @@ body.ad-contact-lock{overflow:hidden!important}
 #home .ad-m-quick-links a:hover,#home .ad-m-quick-links a:active{background:transparent!important;color:#805123!important;}
 }
 </style>
+<style id="ad-new-refinement">
+
+@media(min-width:992px){
+#portfolio .ad-score-highlight .project-about,#portfolio .ad-score-highlight .thumb{overflow:hidden!important;position:relative!important;}
+#portfolio .ad-score-highlight .thumb img{transform-origin:20% 13%!important;transition:transform .55s ease!important;}
+#portfolio .ad-score-highlight:hover .thumb img,#portfolio .ad-score-highlight:focus-within .thumb img{transform:scale(1.10)!important;filter:none!important;opacity:1!important;}
+#portfolio .ad-score-highlight .inner-content::before,#portfolio .ad-score-highlight .inner-content::after,#portfolio .ad-score-highlight .thumb::before,#portfolio .ad-score-highlight .thumb::after,#portfolio .ad-score-highlight .project-about::before{background:none!important;opacity:0!important;pointer-events:none!important;}
+#portfolio .ad-score-highlight .project-about::after{content:''!important;position:absolute!important;inset:0!important;background:linear-gradient(180deg,rgba(0,0,0,.08) 0%,transparent 27%,transparent 67%,rgba(0,0,0,.70) 100%)!important;opacity:1!important;pointer-events:none!important;z-index:1!important;}
+#portfolio .ad-score-highlight:hover .project-about::after,#portfolio .ad-score-highlight:focus-within .project-about::after{background:linear-gradient(180deg,rgba(0,0,0,.025) 0%,transparent 30%,transparent 63%,rgba(0,0,0,.76) 100%)!important;}
+#portfolio .ad-score-highlight .project-summary-v2{z-index:2!important;}
+#portfolio .ad-score-highlight:hover .project-about,#portfolio .ad-score-highlight:hover .thumb{background:transparent!important;}
+}
+
+</style>
 </head>
 
 <body id="page-top">
@@ -830,7 +844,7 @@ body.ad-contact-lock{overflow:hidden!important}
         
         <!-- SECTION - PROJECT START -->
         <section id="portfolio" class="projectv2 section">
-<div class="ad-mobile-portfolio"><h2>Highlights</h2><div class="ad-mobile-project-grid"><a class="ad-mobile-project" href="Podcasts_English.html"><img src="assets/ahImages/Sections/Projects/menprlong.jpg" alt="" loading="lazy"><span>Podcasts: English <b aria-hidden="true">→</b></span></a><a class="ad-mobile-project" href="Podcasts_Arabic.html"><img src="assets/ahImages/Sections/Projects/ARABIC.jpg" alt="" loading="lazy"><span>بودكاست بالعربي <b aria-hidden="true">→</b></span></a><a class="ad-mobile-project" href="Critic.html"><img src="assets/ahImages/Projects/idfa3.jpg" alt="" loading="lazy"><span>TV Content Buyer &amp; Film Critic <b aria-hidden="true">→</b></span></a><a class="ad-mobile-project" href="Redstone.html"><img src="assets/ahImages/Sections/Projects/Red Stone.jpg" alt="" loading="lazy"><span>Film: The Red Stone <b aria-hidden="true">→</b></span></a><a class="ad-mobile-project" href="ForbiddenP.html"><img src="assets/ahImages/Sections/Projects/Forbidden.jpg" alt="" loading="lazy"><span>Film: Forbidden Pilgrimage <b aria-hidden="true">→</b></span></a><a class="ad-mobile-project" href="Baghdad.html"><img src="assets/ahImages/Sections/Projects/Baghdad.png" alt="" loading="lazy"><span>Film: A Story from Baghdad <b aria-hidden="true">→</b></span></a><a class="ad-mobile-project" href="Filmscores.html"><img src="assets/ahImages/Sections/Projects/Filmscores.png" alt="" loading="lazy"><span>Film Scores <b aria-hidden="true">→</b></span></a><a class="ad-mobile-project" href="Training.html"><img src="assets/ahImages/Cert.jps" alt="" loading="lazy"><span>Media Trainer <b aria-hidden="true">→</b></span></a><a class="ad-mobile-project" href="Public%20Speaker.html"><img src="assets/ahImages/AMEJA panelist.jpg" alt="" loading="lazy"><span>Public Speaker <b aria-hidden="true">→</b></span></a></div></div>
+<div class="ad-mobile-portfolio"><h2>Highlights</h2><div class="ad-mobile-project-grid"><a class="ad-mobile-project" href="Podcasts_English.html"><img src="assets/ahImages/Sections/Projects/menprlong.jpg" alt="" loading="lazy"><span>Podcasts: English <b aria-hidden="true">→</b></span></a><a class="ad-mobile-project" href="Podcasts_Arabic.html"><img src="assets/ahImages/Sections/Projects/ARABIC.jpg" alt="" loading="lazy"><span>بودكاست بالعربي <b aria-hidden="true">→</b></span></a><a class="ad-mobile-project" href="Critic.html"><img src="assets/ahImages/Projects/idfa3.jpg" alt="" loading="lazy"><span>TV Content Buyer &amp; Film Critic <b aria-hidden="true">→</b></span></a><a class="ad-mobile-project" href="Redstone.html"><img src="assets/ahImages/Sections/Projects/Red Stone.jpg" alt="" loading="lazy"><span>Film: The Red Stone <b aria-hidden="true">→</b></span></a><a class="ad-mobile-project" href="ForbiddenP.html"><img src="assets/ahImages/Sections/Projects/Forbidden.jpg" alt="" loading="lazy"><span>Film: Forbidden Pilgrimage <b aria-hidden="true">→</b></span></a><a class="ad-mobile-project" href="Baghdad.html"><img src="assets/ahImages/Sections/Projects/Baghdad.png" alt="" loading="lazy"><span>Film: A Story from Baghdad <b aria-hidden="true">→</b></span></a><a class="ad-mobile-project" href="Filmscores.html" aria-label="Film Scores"><img src="assets/ahImages/Projects/Film%20scores.png" alt="" loading="lazy"></a><a class="ad-mobile-project" href="Training.html"><img src="assets/ahImages/Cert.jps" alt="" loading="lazy"><span>Media Trainer <b aria-hidden="true">→</b></span></a><a class="ad-mobile-project" href="Public%20Speaker.html"><img src="assets/ahImages/AMEJA panelist.jpg" alt="" loading="lazy"><span>Public Speaker <b aria-hidden="true">→</b></span></a></div></div>
             <div class="section-content">
                 <div class="container">
                     <div class="wrpper">
@@ -981,16 +995,12 @@ body.ad-contact-lock{overflow:hidden!important}
                                 <!-- //.popup-main -->
 
                             </div>
-                            <div class="projects popup-container background-white">
+                            <div class="projects popup-container background-white ad-score-highlight">
                                 <a href="Filmscores.html"><div class="inner-content position-relative">
-                                    <div class="project-title-v2 position-relative width-100">
-                                        <h3 class="letter-spacing-1 text-uppercase position-absolute">
-                                            Film Scores
-                                        </h3>
-                                    </div>
+                                    
                                     <div class="project-about position-relative">
                                         <div class="thumb">
-                                            <img src="assets/ahImages/Sections/Projects/Filmscores.png" alt="" class="img-responsive"/>
+                                            <img src="assets/ahImages/Projects/Film%20scores.png" alt="" class="img-responsive"/>
                                         </div>
                                     </div>
                                     <div class="project-summary-v2">

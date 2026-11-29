@@ -9,171 +9,202 @@
     <meta http-equiv="X-UA-Compatible" content="IE=edge" />
 
     <!-- Loading Bootstrap CSS -->
-    <link href="assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css">
+    
 
     <!-- Favicon -->
     <link rel="shortcut icon" href="assets/images/favicon.ico"> 
     
     <!-- Loading Font Icons -->
-    <link href="assets/plugins/ionicons/css/ionicons.min.css" rel="stylesheet" type="text/css">
+    
     
     <!-- Include all css plugins (below), or include individual files as needed -->
-    <link href="assets/plugins/jpreloader/css/jpreloader.css" rel="stylesheet" type="text/css">
-    <link href="assets/plugins/magnific-popup/magnific-popup.css" rel="stylesheet" type="text/css">
+    
+    
     
     <!-- Main CSS -->
-    <link href="assets/css/styles.css" rel="stylesheet" type="text/css">
-    <link href="assets/css/responsive.css" rel="stylesheet" type="text/css">
-    <link href="assets/css/font-awesome.min.css" rel="stylesheet" type="text/css">
+    
+    
+    
     
     <!-- Modernizr JS for IE8 support of HTML5 elements and media queries -->
     <!--[if lt IE 8]>
     <script src="assets/plugins/modernizr/modernizr.min.js"></script>
     <![endif]-->
+<style>
+        .ad-float { position: fixed; top: 18px; left: 18px; z-index: 10000; width: 60px; color: white; }
+        .ad-float-controls { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+        .ad-logo { display: block; width: 60px; height: 56px; object-fit: cover; object-position: center; border: 1px solid rgba(255,255,255,.42); border-radius: 3px; box-shadow: 0 2px 12px #0003; }
+        .ad-logo-toggle { display: block; padding: 0; border: 0; background: transparent; cursor: pointer; }
+        .ad-logo-toggle:focus-visible { outline: 2px solid #f0a34a; outline-offset: 3px; }
+        .ad-toggle { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; width: 44px; height: 44px; padding: 8px; background: rgba(17,17,17,.72); border: 1px solid #ffffff38; border-radius: 4px; cursor: pointer; }
+        .ad-toggle span { display: block; width: 23px; height: 2px; background: white; transition: transform .2s, opacity .2s; }
+        .ad-float.is-open .ad-toggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+        .ad-float.is-open .ad-toggle span:nth-child(2) { opacity: 0; }
+        .ad-float.is-open .ad-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+        .ad-menu { position: absolute; top: 0; left: 0; width: min(310px, calc(100vw - 32px)); padding: 76px 20px 22px; overflow: auto; max-height: calc(100vh - 36px); border-radius: 5px; background: #141414; box-shadow: 0 12px 38px #0005; isolation: isolate; transform-origin: top left; opacity: 0; transform: scale(.22,.16); visibility: hidden; pointer-events: none; transition: transform .25s ease, opacity .2s ease, visibility .25s; }
+        .ad-menu::before { content: ''; position: absolute; inset: 0; background: url('assets/ahImages/logo2026.jpg') center top / cover no-repeat; opacity: .34; z-index: -2; }
+        .ad-menu::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, #1113, #111b 65%, #111e); z-index: -1; }
+        .ad-float.is-open .ad-menu { transform: scale(1); opacity: 1; visibility: visible; pointer-events: auto; }
+        .ad-float-controls { position: relative; z-index: 1; }
+        .ad-float.is-open .ad-float-controls { flex-direction: row; align-items: flex-start; width: min(310px, calc(100vw - 32px)); justify-content: flex-end; padding: 10px; pointer-events: none; }
+        .ad-float.is-open .ad-toggle { pointer-events: auto; }
+        .ad-float.is-open .ad-logo-toggle { display: none; }
+        .ad-menu a { display: flex; justify-content: space-between; align-items: center; color: #fff !important; text-decoration: none !important; font: inherit; font-size: 17px; font-weight: 600; text-transform: uppercase; letter-spacing: .035em; padding: 15px 5px; border-bottom: 1px solid #ffffff40; }
+        .ad-menu a::after { content: '→'; color: #f0a34a; }
+        .ad-menu a:hover, .ad-menu a:focus-visible { background: #ffffff18; }
+        .ad-toggle:focus-visible, .ad-menu a:focus-visible { outline: 2px solid #f0a34a; outline-offset: 2px; }
+        @media (prefers-reduced-motion: reduce) { .ad-menu, .ad-toggle span { transition: none; } }
+.ad-float{left:auto;right:6.6vw;top:64%;width:74px;transform:translateY(-50%);font-family:Arial,sans-serif;z-index:10001}
+.ad-logo{width:74px;height:70px}.ad-toggle span{flex:0 0 2px;margin:0}.ad-menu{left:auto;right:0;top:auto;bottom:0;transform-origin:bottom right;box-sizing:border-box}.ad-float.is-open{top:max(16px,calc((100dvh - 460px)/2));transform:none}.ad-float.is-open .ad-menu{top:0;bottom:auto;padding:58px 20px 16px;max-height:calc(100dvh - 32px)}.ad-float.is-open .ad-float-controls{width:74px;padding:8px;align-items:flex-end;flex-direction:column}.ad-menu a{padding:clamp(4px,1.25vh,12px) 5px;line-height:1.25}.ad-toggle{box-sizing:border-box}
+body#page-top{padding:0!important;margin:0!important;transform:none!important;filter:none!important;perspective:none!important}.wrapper{margin:0!important;padding:0!important;width:100%!important;max-width:none!important;left:auto!important}.film-layout{display:flex;align-items:flex-start;width:100%;min-height:100vh}.film-visual{width:46%;flex:0 0 46%;position:sticky;top:0;height:100vh;background:#161616;display:flex;align-items:center;justify-content:center;overflow:hidden}.film-visual img{display:block;width:100%;height:100%;object-fit:cover;object-position:center}.film-visual.fp img{object-fit:contain}.film-copy{flex:1;min-width:0;padding:clamp(32px,4vw,80px) clamp(100px,12vw,220px) 50px clamp(24px,3vw,60px)}.film-copy .heading{margin-top:10px}.film-copy .button{max-width:100%;white-space:normal}.film-copy .line-button-text{white-space:normal}.film-video{margin:20px 0;width:100%;}.film-video[hidden]{display:none!important}.film-video iframe{display:block;width:100%;aspect-ratio:16/9;border:0;background:#111}.film-video-tools{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:8px;font-size:14px}.film-video-tools button{border:1px solid #777;background:transparent;color:inherit;border-radius:4px;padding:5px 10px;cursor:pointer}.film-video-tools a{color:#625cf6;text-decoration:underline}.film-video-tools button:focus-visible{outline:2px solid #625cf6}
+@media(max-width:991px){.ad-float,.ad-float.is-open{top:12px;right:12px;left:auto;width:49px;transform:none}.ad-logo{width:49px;height:46px}.ad-float-controls{gap:6px}.ad-menu{top:0;bottom:auto;transform-origin:top right}.ad-float.is-open .ad-float-controls{width:49px;padding:8px 0 0}.ad-float.is-open .ad-menu{max-height:calc(100dvh - 24px)}.film-layout{display:block}.film-visual{position:relative;width:100%;height:auto;max-height:none;display:block}.film-visual img,.film-visual.fp img{width:100%;height:auto;max-height:75vh;object-fit:contain}.film-copy{padding:28px 20px 40px}.film-copy .heading{padding-right:42px}}
+
+
+html{margin:0;scroll-behavior:smooth}*,*::before,*::after{box-sizing:border-box}body#page-top{background:#f8f8fa;color:#22232a;font-family:Arial,Helvetica,sans-serif;font-size:17px;line-height:1.65;opacity:1!important;visibility:visible!important;overflow:auto!important}main.film-layout{opacity:1;visibility:visible}.film-copy .badge{display:inline-block;margin:0;background:#625cf6;color:white;padding:4px 12px;font-size:12px;letter-spacing:.08em;text-transform:uppercase}.film-copy .heading{font-size:clamp(30px,3.2vw,54px);line-height:1.12;font-weight:800;margin:12px 0 24px}.film-copy .grey-text{color:#4e4f58;margin:0 0 18px}.film-copy .button{display:block;width:fit-content;max-width:100%;margin:10px 0;padding:10px 17px;border:1px solid #625cf6;border-radius:3px;color:#4e48c4;text-decoration:none;font-size:15px;font-weight:600;line-height:1.5;transition:background .18s,color .18s}.film-copy .button:hover,.film-copy .button:focus-visible{background:#625cf6;color:white}.film-copy .color-hover{display:none}.film-copy iframe{max-width:100%}.film-copy [hidden]{display:none!important}.ad-menu a{line-height:1.25}.ad-float-controls button{margin:0}.film-visual img{max-width:100%}@media(max-width:991px){.film-copy .heading{font-size:34px}.film-copy{padding:28px 20px 40px}.film-visual{min-height:0}} 
+</style>
+<link href="assets/css/styles.css" rel="stylesheet" type="text/css">
+<style>
+/* Film presentation: local layout independent of the legacy theme's positioning. */
+body#page-top{background:#f8f8fa;color:#292a30;font-family:Arial,Helvetica,sans-serif;font-size:18px;line-height:1.65;overflow-x:hidden!important}
+main.film-layout{visibility:visible!important;opacity:1!important;display:grid!important;grid-template-columns:minmax(0,44%) minmax(0,56%);align-items:start;min-height:100vh;width:100%;position:relative;margin:0!important;padding:0!important}
+main.film-layout .film-visual{width:100%!important;position:sticky!important;top:0;height:100vh!important;display:flex!important;visibility:visible!important;opacity:1!important;background:#171717;overflow:hidden}
+main.film-layout .film-visual img{width:100%!important;height:100%!important;object-fit:cover;display:block!important;opacity:1!important;visibility:visible!important}
+main.film-layout .film-visual.fp img{object-fit:contain}
+main.film-layout .film-copy{align-self:center;width:100%;min-width:0;padding:55px clamp(85px,8vw,150px) 55px clamp(30px,4vw,65px);margin:0!important;position:relative;overflow:visible}
+.film-copy .heading{font-family:Oswald,'Arial Narrow',Arial,sans-serif;font-weight:600;font-size:clamp(34px,3vw,52px);line-height:1.18;text-transform:uppercase;color:#292a30;margin:18px 0 28px;letter-spacing:0}
+.film-copy .badge{background:#625cf6;color:#fff;border-radius:0;font-size:12px;padding:5px 12px;letter-spacing:.09em}
+.film-copy .grey-text{font-size:19px;line-height:1.7;color:#55565e;margin:0 0 24px;letter-spacing:.015em}
+.film-facts{margin:0 0 25px;display:grid;gap:16px}
+.film-fact{display:grid;grid-template-columns:35px minmax(0,1fr);gap:13px;align-items:start;padding:0 0 15px;border-bottom:1px solid #dedde1}
+.film-fact svg{width:29px;height:29px;color:#d8943d;margin-top:3px}
+.film-fact-label{display:block;font-family:Oswald,'Arial Narrow',Arial,sans-serif;text-transform:uppercase;font-size:19px;line-height:1.3;letter-spacing:.045em;font-weight:600;color:#292a30;margin-bottom:4px}
+.film-fact-text{font-size:17px;line-height:1.55;color:#55565e;display:block}
+.film-actions{display:flex;flex-wrap:wrap;gap:9px 13px;align-items:flex-start}
+.film-copy .film-actions>a.button{display:inline-flex!important;align-items:center;min-height:47px;width:auto!important;max-width:100%;margin:0!important;padding:10px 14px!important;border:0!important;border-left:2px solid #f0a34a!important;border-radius:0;background:transparent;color:#292a30!important;font-family:Oswald,'Arial Narrow',Arial,sans-serif;font-size:17px;font-weight:500;text-transform:uppercase;line-height:1.4;text-decoration:none!important;position:relative;white-space:normal}
+.film-copy .film-actions>a.button:hover,.film-copy .film-actions>a.button:focus-visible{background:#f0a34a25!important;color:#292a30!important}
+.film-copy .line-button-text{font:inherit!important;color:inherit!important;position:static!important;white-space:normal}
+.film-actions .film-video,.film-actions #soundTrack{flex:0 0 100%;min-width:0}
+.film-video-tools a{color:#8a561e}
+@media(max-width:991px){main.film-layout{display:block!important}main.film-layout .film-visual{position:relative!important;height:auto!important;max-height:none}main.film-layout .film-visual img{height:auto!important;max-height:75vh;object-fit:contain}main.film-layout .film-copy{padding:32px 23px 45px}.film-copy .heading{font-size:34px;padding-right:0}.film-copy .grey-text{font-size:18px}.film-fact-text{font-size:17px}.film-copy .film-actions>a.button{font-size:16px;min-height:44px}}
+</style>
+
+<style>
+/* Preserve the full original poster in both films, without zoom or cropping. */
+main.film-layout .film-visual img,main.film-layout .film-visual.fp img{object-fit:contain!important;object-position:center!important;max-width:100%!important;max-height:100%!important}
+.film-return.post-panel{position:static!important;display:block!important;width:auto!important;height:auto!important;margin:24px 0 0!important;padding:0!important;transform:none!important;float:none!important;text-align:left!important}
+.film-return .post-back-link{display:inline-block;position:static!important;text-decoration:none;color:#292a30}
+.film-return .link-v1{position:static!important;display:inline-block;font-size:15px;line-height:1.5;letter-spacing:.04em;border-bottom:1px solid #f0a34a;padding-bottom:3px}
+.film-return .link-v1::before{content:'←';margin-right:9px;color:#d8943d}
+@media(min-width:992px){
+ .film-title-row{display:flex;align-items:center;gap:clamp(18px,2vw,36px);margin-bottom:20px}
+ .film-title-text{min-width:0;flex:0 1 auto}
+ .film-title-text .heading{margin-bottom:0}
+ .film-nav-anchor{flex:0 0 74px;height:122px}
+ #ad-floating-nav{left:var(--film-nav-left,auto)!important;right:var(--film-nav-right,16px)!important;top:var(--film-nav-top,16px)!important;transform:none!important}
+ #ad-floating-nav.is-open{top:var(--film-menu-top,16px)!important}
+ #ad-floating-nav .ad-menu{top:0;bottom:auto;transform-origin:top right}
+}
+@media(max-width:991px){.film-nav-anchor{display:none}.film-return.post-panel{margin-top:20px!important}main.film-layout .film-visual img,main.film-layout .film-visual.fp img{width:100%!important;height:auto!important;max-height:none!important}}
+</style>
+<style>
+main.film-layout .film-visual{background:#000!important}
+main.film-layout .film-visual img,main.film-layout .film-visual.fp img{object-fit:contain!important;object-position:center!important;transform:none!important;clip-path:none!important}
+.film-return{margin:24px 0 0!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important;width:fit-content!important}
+.film-return .film-home{display:inline-flex!important;align-items:center;gap:10px;color:#292a30!important;background:transparent!important;border:0!important;padding:5px 0!important;text-decoration:none!important;font-size:15px;font-weight:600;line-height:1.5}
+.film-return .film-home::before,.film-return .film-home::after{content:none!important;display:none!important}
+.film-return .film-home:hover span{text-decoration:underline;text-underline-offset:4px}
+@media(max-width:991px){.film-return{margin-top:20px!important}}
+</style>
+<style id="film-poster-flush">
+/* Fit the column to the portrait artwork rather than letterboxing the artwork inside it. */
+@media(min-width:992px){
+ main.film-layout{grid-template-columns:minmax(0,min(46vw,71.6vh)) minmax(0,1fr)!important;}
+ main.film-layout .film-visual{height:auto!important;min-height:0!important;align-self:start;background:transparent!important;display:block!important;}
+ main.film-layout .film-visual img,main.film-layout .film-visual.fp img{display:block!important;width:100%!important;height:auto!important;max-height:none!important;object-fit:contain!important;object-position:top center!important;}
+}
+@media(max-width:991px){main.film-layout .film-visual{background:transparent!important;}}
+.film-return .film-home{font-family:Arial,Helvetica,sans-serif!important;font-size:17px!important;font-weight:600!important;letter-spacing:0!important;line-height:1.5!important;gap:12px!important;min-height:36px;align-items:center!important;white-space:nowrap;}
+.film-return .film-home svg{display:block!important;flex:0 0 28px!important;width:28px!important;height:16px!important;max-width:none!important;transform:none!important;}
+.film-return .film-home span{display:inline-block!important;line-height:1.5!important;letter-spacing:0!important;transform:none!important;}
+</style>
+<style id="film-desktop-player-order">
+@media(min-width:992px){
+ .film-actions > .film-video,.film-actions > #soundTrack{order:10;flex:0 0 100%;width:100%;}
+}
+</style>
+<style id="baghdad-layout">@media(max-width:991px){main.film-layout .film-visual{height:auto!important;}main.film-layout .film-visual img{height:auto!important;max-height:none!important;}} .film-video iframe{aspect-ratio:16/9;} </style>
+<style id="ad-contact-style">
+#ad-contact-dialog{box-sizing:border-box;width:min(560px,calc(100vw - 28px));max-width:none;max-height:calc(100dvh - 30px);overflow:auto;margin:auto;padding:clamp(20px,4vw,34px);border:1px solid #666872;border-radius:10px;background:#34363f;color:#f4f3f1;box-shadow:0 20px 80px #0006;font-family:Arial,sans-serif;text-align:left;position:fixed;inset:0;z-index:2147483647;overscroll-behavior:contain}
+#ad-contact-dialog::backdrop{background:rgba(15,16,20,.72);backdrop-filter:blur(3px)}
+#ad-contact-dialog *{box-sizing:border-box}
+#ad-contact-dialog .ad-contact-head{display:flex;align-items:center;justify-content:space-between;gap:16px;margin-bottom:12px}
+#ad-contact-dialog h2{font:600 25px/1.25 Arial,sans-serif;letter-spacing:1px;color:#fff;margin:0;text-transform:uppercase}
+#ad-contact-dialog .ad-close{background:transparent;color:#eee;border:0;font-size:28px;line-height:1;cursor:pointer;width:36px;height:36px;padding:0}
+#ad-contact-dialog .ad-contact-rule{width:44px;height:2px;background:#efa34e;margin:0 0 16px}
+#ad-contact-dialog p{color:#d8d9df;font:15px/1.5 Arial,sans-serif;margin:0 0 16px}
+#ad-contact-dialog label{display:block;color:#f1f1f3;font:500 14px/1.4 Arial,sans-serif;margin:12px 0 6px}
+#ad-contact-dialog input:not([type=hidden]),#ad-contact-dialog textarea{width:100%;background:#292b33;border:1px solid #737580;border-radius:5px;color:#fff;padding:11px 12px;font:16px/1.4 Arial,sans-serif;margin:0;box-shadow:none;outline-offset:2px}
+#ad-contact-dialog textarea{resize:vertical;min-height:120px;max-height:36vh}
+#ad-contact-dialog .ad-count{text-align:right;color:#c0c1c8;font:12px/1.5 Arial,sans-serif;margin-top:4px}
+#ad-contact-dialog .ad-send{display:block;width:100%;background:#efa34e;color:#202127;border:0;border-radius:4px;font:600 15px/1.4 Arial,sans-serif;padding:13px;margin-top:15px;cursor:pointer;letter-spacing:.6px}
+#ad-contact-dialog .ad-send:disabled{opacity:.65;cursor:wait}
+#ad-contact-dialog .ad-trap{position:absolute;left:-10000px;width:1px;height:1px;overflow:hidden}
+#ad-contact-dialog .ad-status{font:14px/1.5 Arial,sans-serif;margin:12px 0 0;color:#f3e1c7;min-height:0}
+#ad-contact-dialog :focus-visible{outline:2px solid #efa34e;outline-offset:3px}
+body.ad-contact-lock{overflow:hidden!important}
+</style>
 </head>
-
 <body id="page-top">
-  
-    <!-- BACKGROUND GRID START -->
-    <div class="background-grid height-100 position-fixed">
-        <span class="column height-100"></span>
-        <span class="column height-100"></span>
-        <span class="column height-100"></span>
-        <span class="column height-100 hidden-xs"></span>
-        <span class="column height-100 hidden-xs hidden-sm"></span>
-        <span class="column height-100 hidden-xs hidden-sm"></span>
-    </div>
-    <!-- //BACKGROUND GRID END -->
-    
-    <!-- HEADER START -->
-    <header class="header">
-        <div class="logo text-center">
-            <div class="display-table height-100 width-100">
-                <div class="display-table-cell vertical-align-middle">
-                    <img src="assets/ahImages/logo2026.jpg" alt="">
-                </div>
-                <!-- //.display-table-cell -->
-            </div>
-            <!-- //.display-table -->
-        </div>
-        <!-- //.logo -->
-        
-        <div class="nav-trigger nav-trigger-open">
-            <div class="nav-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <!-- //.nav-toggle -->
-        </div>
-        <!-- //.nav-trigger -->
-    </header>
-    <!-- //HEADER END -->
-    
-    
-    
-    <!-- NAVIGATION START -->
-    <div id="navigation" class="navbar navbar-display-block" role="navigation">
-        <div class="container-fluid display-table height-100 width-100">
-            <div class="nav-wraper display-table-cell width-100">
-                <div class="nav-trigger nav-trigger-close">
-                    <span></span>
-                    <span></span>
-                </div>
-                <!-- //.nav-trigger -->
+<div class="ad-float" id="ad-floating-nav">
+<div class="ad-float-controls">
+<button aria-controls="ad-menu" aria-expanded="false" aria-label="Open menu" class="ad-logo-toggle" type="button"><img alt="Ahmad Damen" class="ad-logo" src="assets/ahImages/logo2026.jpg"/></button>
+<button aria-controls="ad-menu" aria-expanded="false" aria-label="Open menu" class="ad-toggle" type="button"><span></span><span></span><span></span></button>
+</div>
+<nav aria-label="Main navigation" class="ad-menu" id="ad-menu" inert="">
+<a href="index.html#home">Home</a>
+<a href="index.html#work-experiences">About Me</a>
+<a href="index.html#portfolio">Highlights</a>
+<a href="index.html#music">Music</a>
+<a href="index.html#writings">Writing</a>
+<a href="index.html#testimonials">Testimonials</a>
+<a href="index.html#citizen">World Citizen</a>
+<a href="index.html#get-in-touch">Contact Me</a>
+</nav>
+</div>
+<main class="film-layout"><div class="film-visual fp"><img src="assets/ahImages/Sections/Projects/Baghdad.png" alt="A Story from Baghdad artwork"></div><div class="film-copy">
 
-                <ul class="nav navbar-nav text-center text-small text-uppercase">
-                    <li class="page-scroll"><a href="index.html#home">Home</a></li>
-                    <li class="page-scroll"><a href="index.html#work-experiences">About Me</a></li>
-                    <li class="page-scroll"><a href="index.html#portfolio">Highlights</a></li>
-                    <li class="page-scroll"><a href="index.html#music">Music</a></li>
-                   <!-- <li class="page-scroll"><a href="#writing">Writing</a></li> -->
-                    <li class="page-scroll"><a href="index.html#contact">Contact</a></li>
-                </ul>
+<div class="film-title-row"><div class="film-title-text"><p class="badge color">Feature Film</p>
+<h1 class="heading">A Story from Baghdad (2016)</h1></div><div class="film-nav-anchor" aria-hidden="true"></div></div>
+<p class="grey-text">Unearth the enigmatic history of Baghdad, from its 8th-century origins to the captivating Al Adamiyyeh neighborhood. Through local voices, witness the city&#x27;s rise and fall, and confront the looming challenges of tomorrow.</p>
+<p class="grey-text">Due to copyright laws, the final film is available for viewing upon demand.</p>
+<div class="film-actions">
+<a aria-controls="film-video" aria-expanded="false" class="button link-button w-inline-block" data-video="https://www.facebook.com/plugins/video.php?href=https%3A%2F%2Fwww.facebook.com%2Fwatch%2F%3Fv%3D1698483267034537&amp;show_text=false&amp;autoplay=true" href="https://www.facebook.com/watch/?v=1698483267034537" target="_blank" rel="noopener noreferrer"><div class="line-button-text">Watch Teaser</div></a>
+<a class="button link-button w-inline-block" href="index.html#get-in-touch" data-contact-open aria-haspopup="dialog" aria-controls="ad-contact-dialog"><div class="line-button-text">Request a screener</div></a>
+<div class="film-video" hidden id="film-video"><div class="film-video-tools"><button type="button">Close player</button><a href="https://www.facebook.com/watch/?v=1698483267034537" rel="noopener noreferrer" target="_blank">Watch on Facebook ↗</a></div><iframe allow="autoplay; fullscreen; picture-in-picture; encrypted-media" allowfullscreen title="Film teaser"></iframe></div>
+</div>
+<div class="film-return"><a class="film-home" href="index.html"><svg viewBox="0 0 28 16" width="28" height="16" aria-hidden="true"><path d="M2 8H26" stroke="currentColor" stroke-width="1.6"/><path d="M2 8L10 3V8Z" fill="currentColor"/></svg><span>Return to Home</span></a></div>
+</div></main>
+<script>(function(){const root=document.getElementById('ad-floating-nav'),menu=root.querySelector('nav'),buttons=root.querySelectorAll('button');function set(open){root.classList.toggle('is-open',open);menu.toggleAttribute('inert',!open);buttons.forEach(b=>{b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'Close menu':'Open menu')})}buttons.forEach(b=>b.addEventListener('click',()=>set(!root.classList.contains('is-open'))));document.addEventListener('click',e=>{if(!root.contains(e.target))set(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape'){set(false)}});const panel=document.querySelector('.film-video'),frame=panel.querySelector('iframe'),fallback=panel.querySelector('a');let active=null;function close(){panel.hidden=true;frame.removeAttribute('src');if(active)active.setAttribute('aria-expanded','false');active=null}document.querySelectorAll('[data-video]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();if(active===a){close();return}close();active=a;a.setAttribute('aria-expanded','true');frame.src=a.dataset.video;frame.title=a.textContent.trim();fallback.href=a.href;panel.hidden=false;panel.scrollIntoView({block:'nearest',behavior:'smooth'})}));panel.querySelector('button').addEventListener('click',()=>{const a=active;close();if(a)a.focus()});})();</script>
 
-            </div>
-            <!-- //.display-table-cell -->
-        </div>
-        <!-- //.container-fluid -->
-    </div>
-    <!-- //NAVIGATION END -->
-    
-    
-    
-    <!-- WRAPPER START -->
-    <div class="wrapper">
-        
-        <!-- SECTION - HOME START -->
-        <section id="home" class="no-padding-tb width-100">
-            
-            <div class="container-fluid">
-                <div class="row">
-
-                    <div class="col-md-6">
-                        <div class="blog-img fix" style="background-image: url('./assets/ahImages/Projects/Baghdadcropped.png');">
-                        </div>
-                    </div>
-
-                    <div class="col-md-6">
-                        <div class="blog-split-content">
-                            <div class="hero-split-intro">
-                                
-                                <div class="post-panel nav-left">
-                                    <a href="index.html" class="post-back-link w-inline-block">
-                                        <div class="link-v1">Back to Home</div>
-                                    </a>
-                                </div>
-                                <p class="badge color">TV Series Pilot</a>
-                                <h1 class="heading">A Story from Baghdad (2016)</h1>
-                                <p class="grey-text">Unearth the enigmatic history of Baghdad, from its 8th-century origins to the captivating Al Adamiyyeh neighborhood. Through local voices, witness the city's rise and fall, and confront the looming challenges of tomorrow..</p>
-                                  <div>
-                                </div>
-                                    <div>
-                            
-                                <a href="https://www.facebook.com/watch/?v=1698483267034537" target="_blank" class="button link-button w-inline-block">
-                                <div class="line-button-text">Watch Teaser</div><div class="color-hover left"></div>
-                                 <!--  <div class="line-button-text">GO TO PORTFOLIO</div><div class="color-hover left"></div>-->
-                                </a>
-                                </div>
-                                <p> </p>
-                                <p class="grey-text">Due to copyright laws, the final film is available for viewing upon demand.</p>
-                            
-                            <a href="mailto:adamen@mbn-news.com" Send Email target="_blank" class="button link-button w-inline-block">
-                                <div class="line-button-text">Request a screener</div><div class="color-hover left"></div>
-                                 <!--  <div class="line-button-text">GO TO PORTFOLIO</div><div class="color-hover left"></div>-->
-                                </a>
-
-                    </div>
-                    <!-- //.col-md-6 -->
-
-                </div>
-                <!-- //.row -->
-            </div>
-            </div>
-            <!-- //.container -->
-            
-        </section>
-        <!-- //SECTION - HOME END -->
-
-    </div>
-    <!-- //WRAPPER END -->
-    
-    
-    <!-- Loading jQuery -->
-    <script src="assets/plugins/jquery/jquery.min.js"></script>
-    
-    <!-- Loading Bootstrap JS -->
-    <script src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
-    
-    <!-- Include all js plugins (below) -->
-    <script src="assets/plugins/jpreloader/js/jpreloader.min.js"></script>
-    <script src="assets/plugins/debouncer/debouncer.js"></script>
-    <script src="assets/plugins/easing/jquery.easing.min.js"></script>
-    <script src="assets/plugins/magnific-popup/jquery.magnific-popup.min.js"></script>
-    
-    <!-- Loading Theme JS -->
-    <script src="assets/js/main.js"></script>
-    
+<script>(function(){const nav=document.getElementById('ad-floating-nav'),anchor=document.querySelector('.film-nav-anchor');function position(){if(innerWidth<992)return;const r=anchor.getBoundingClientRect();const left=Math.max(12,Math.min(r.left,innerWidth-86));const top=Math.max(12,Math.min(r.top,innerHeight-134));nav.style.setProperty('--film-nav-left',left+'px');nav.style.setProperty('--film-nav-right','auto');nav.style.setProperty('--film-nav-top',top+'px');nav.style.setProperty('--film-menu-top',Math.max(12,Math.min(top,innerHeight-460))+'px')}addEventListener('resize',position);addEventListener('scroll',position,{passive:true});addEventListener('load',position);if(document.fonts)document.fonts.ready.then(position);if(window.ResizeObserver)new ResizeObserver(position).observe(document.querySelector('.film-title-row'));position()})();</script>
+<dialog id="ad-contact-dialog" aria-labelledby="ad-contact-title">
+<div class="ad-contact-head"><h2 id="ad-contact-title">Contact Me</h2><button type="button" class="ad-close" aria-label="Close contact form">×</button></div><div class="ad-contact-rule"></div>
+<p>Have a question or interested in working together? Get in touch.</p>
+<form id="ad-contact-form" action="https://formspree.io/f/xbgoeznv" method="POST">
+<label for="ad-contact-name">Your name</label><input id="ad-contact-name" name="name" autocomplete="name" maxlength="100" required>
+<label for="ad-contact-email">Your email</label><input id="ad-contact-email" name="email" type="email" autocomplete="email" maxlength="254" required>
+<label for="ad-contact-subject">Subject</label><input id="ad-contact-subject" name="subject" maxlength="150" value="Screener request: A Story from Baghdad" required>
+<label for="ad-contact-message">Message</label><textarea id="ad-contact-message" name="message" rows="5" maxlength="3000" required></textarea><div class="ad-count" id="ad-contact-count">0 / 3,000 characters</div>
+<div class="ad-trap" aria-hidden="true"><label for="ad-contact-gotcha">Leave this blank</label><input id="ad-contact-gotcha" name="_gotcha" tabindex="-1" autocomplete="off"></div>
+<button class="ad-send" type="submit">SEND MESSAGE</button><div class="ad-status" role="status" aria-live="polite"></div>
+</form></dialog>
+<script id="ad-contact-script">(function(){
+const d=document.getElementById('ad-contact-dialog'), f=document.getElementById('ad-contact-form'), msg=document.getElementById('ad-contact-message'), count=document.getElementById('ad-contact-count'), status=d.querySelector('.ad-status'), send=d.querySelector('.ad-send');let opener=null;
+function update(){count.textContent=msg.value.length.toLocaleString('en-US')+' / 3,000 characters';}
+function close(){if(d.open)d.close();}
+document.querySelectorAll('[data-contact-open]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();opener=a.closest('#ad-menu')?document.querySelector('#ad-floating-nav .ad-toggle'):a;if(!d.open){d.showModal();document.body.classList.add('ad-contact-lock');document.getElementById('ad-contact-name').focus({preventScroll:true});}}));
+d.querySelector('.ad-close').addEventListener('click',close);d.addEventListener('click',e=>{if(e.target===d){const r=d.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)close();}});d.addEventListener('close',()=>{document.body.classList.remove('ad-contact-lock');if(opener)opener.focus({preventScroll:true});});msg.addEventListener('input',update);
+f.addEventListener('submit',async e=>{e.preventDefault();if(send.disabled||!f.reportValidity())return;send.disabled=true;send.textContent='SENDING…';status.textContent='';try{const response=await fetch(f.action,{method:'POST',body:new FormData(f),headers:{Accept:'application/json'}});if(!response.ok)throw new Error('Submission failed');f.reset();update();status.textContent='Thank you. Your message has been submitted successfully.';}catch(err){status.textContent='Your message could not be sent. Please try again. Your text has been kept.';}finally{send.disabled=false;send.textContent='SEND MESSAGE';}});
+})();</script>
 </body>
-
 </html>

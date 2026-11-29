@@ -1,37 +1,29 @@
-<!doctype html>
-<html lang="zxx"> 
+<!DOCTYPE html>
 
+<html lang="zxx">
 <head>
-    <meta charset="utf-8">
-    <title>بودكاست بالعربي</title>
-    <meta name="description" content="Maron - One Page Personal Themplate"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-
-    <!-- Loading Bootstrap CSS -->
-    <link href="assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css">
-
-    <!-- Favicon -->
-    <link rel="shortcut icon" href="assets/images/favicon.ico"> 
-    
-    <!-- Loading Font Icons -->
-    <link href="assets/plugins/ionicons/css/ionicons.min.css" rel="stylesheet" type="text/css">
-    
-    <!-- Include all css plugins (below), or include individual files as needed -->
-    <link href="assets/plugins/jpreloader/css/jpreloader.css" rel="stylesheet" type="text/css">
-    <link href="assets/plugins/magnific-popup/magnific-popup.css" rel="stylesheet" type="text/css">
-    
-    <!-- Main CSS -->
-    <link href="assets/css/styles.css" rel="stylesheet" type="text/css">
-    <link href="assets/css/responsive.css" rel="stylesheet" type="text/css">
-    <link href="assets/css/font-awesome.min.css" rel="stylesheet" type="text/css">
-    
-    <!-- Modernizr JS for IE8 support of HTML5 elements and media queries -->
-    <!--[if lt IE 8]>
+<meta charset="utf-8"/>
+<title>بودكاست بالعربي</title>
+<meta content="Maron - One Page Personal Themplate" name="description">
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible">
+<!-- Loading Bootstrap CSS -->
+<link href="assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css"/>
+<!-- Favicon -->
+<link href="assets/images/favicon.ico" rel="shortcut icon"/>
+<!-- Loading Font Icons -->
+<link href="assets/plugins/ionicons/css/ionicons.min.css" rel="stylesheet" type="text/css"/>
+<!-- Include all css plugins (below), or include individual files as needed -->
+<link href="assets/plugins/jpreloader/css/jpreloader.css" rel="stylesheet" type="text/css"/>
+<link href="assets/plugins/magnific-popup/magnific-popup.css" rel="stylesheet" type="text/css"/>
+<!-- Main CSS -->
+<link href="assets/css/styles.css" rel="stylesheet" type="text/css"/>
+<link href="assets/css/responsive.css" rel="stylesheet" type="text/css"/>
+<link href="assets/css/font-awesome.min.css" rel="stylesheet" type="text/css"/>
+<!-- Modernizr JS for IE8 support of HTML5 elements and media queries -->
+<!--[if lt IE 8]>
     <script src="assets/plugins/modernizr/modernizr.min.js"></script>
     <![endif]-->
-
-
 <style>
 .arabic-content {
     direction: rtl;
@@ -81,7 +73,6 @@
     text-align: right !important;
 }
 </style>
-
 <style id="fusul-preview-styles">
 .arabic-content .investigative-feature {
     padding: 12px 16px !important; border-right: 5px solid #625cf6 !important;
@@ -113,206 +104,191 @@
 @media (max-width: 767px) { .arabic-content .fusul-card { font-size: 17px; gap: 10px; } .fusul-thumb { flex-basis: 108px; } }
 @media (max-width: 360px) { .fusul-thumb { flex-basis: 90px; } }
 </style>
-</head>
+</meta></meta><style id="inner-navigation-update">
+        .ad-float { position: fixed; top: 18px; left: 18px; z-index: 10000; width: 60px; color: white; }
+        .ad-float-controls { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+        .ad-logo { display: block; width: 60px; height: 56px; object-fit: cover; object-position: center; border: 1px solid rgba(255,255,255,.42); border-radius: 3px; box-shadow: 0 2px 12px #0003; }
+        .ad-logo-toggle { display: block; padding: 0; border: 0; background: transparent; cursor: pointer; }
+        .ad-logo-toggle:focus-visible { outline: 2px solid #f0a34a; outline-offset: 3px; }
+        .ad-toggle { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; width: 44px; height: 44px; padding: 8px; background: rgba(17,17,17,.72); border: 1px solid #ffffff38; border-radius: 4px; cursor: pointer; }
+        .ad-toggle span { display: block; width: 23px; height: 2px; background: white; transition: transform .2s, opacity .2s; }
+        .ad-float.is-open .ad-toggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+        .ad-float.is-open .ad-toggle span:nth-child(2) { opacity: 0; }
+        .ad-float.is-open .ad-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+        .ad-menu { position: absolute; top: 0; left: 0; width: min(310px, calc(100vw - 32px)); padding: 76px 20px 22px; overflow: auto; max-height: calc(100vh - 36px); border-radius: 5px; background: #141414; box-shadow: 0 12px 38px #0005; isolation: isolate; transform-origin: top left; opacity: 0; transform: scale(.22,.16); visibility: hidden; pointer-events: none; transition: transform .25s ease, opacity .2s ease, visibility .25s; }
+        .ad-menu::before { content: ''; position: absolute; inset: 0; background: url('assets/ahImages/logo2026.jpg') center top / cover no-repeat; opacity: .34; z-index: -2; }
+        .ad-menu::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, #1113, #111b 65%, #111e); z-index: -1; }
+        .ad-float.is-open .ad-menu { transform: scale(1); opacity: 1; visibility: visible; pointer-events: auto; }
+        .ad-float-controls { position: relative; z-index: 1; }
+        .ad-float.is-open .ad-float-controls { flex-direction: row; align-items: flex-start; width: min(310px, calc(100vw - 32px)); justify-content: flex-end; padding: 10px; pointer-events: none; }
+        .ad-float.is-open .ad-toggle { pointer-events: auto; }
+        .ad-float.is-open .ad-logo-toggle { display: none; }
+        .ad-menu a { display: flex; justify-content: space-between; align-items: center; color: #fff !important; text-decoration: none !important; font: inherit; font-size: 17px; font-weight: 600; text-transform: uppercase; letter-spacing: .035em; padding: 15px 5px; border-bottom: 1px solid #ffffff40; }
+        .ad-menu a::after { content: '→'; color: #f0a34a; }
+        .ad-menu a:hover, .ad-menu a:focus-visible { background: #ffffff18; }
+        .ad-toggle:focus-visible, .ad-menu a:focus-visible { outline: 2px solid #f0a34a; outline-offset: 2px; }
+        @media (prefers-reduced-motion: reduce) { .ad-menu, .ad-toggle span { transition: none; } }
+.ad-float{left:auto;right:6.6vw;top:64%;width:74px;transform:translateY(-50%);font-family:Arial,sans-serif;z-index:10001}
+.ad-logo{width:74px;height:70px}.ad-toggle span{flex:0 0 2px;margin:0}.ad-menu{left:auto;right:0;top:auto;bottom:0;transform-origin:bottom right;box-sizing:border-box}.ad-float.is-open{top:max(16px,calc((100dvh - 460px)/2));transform:none}.ad-float.is-open .ad-menu{top:0;bottom:auto;padding:58px 20px 16px;max-height:calc(100dvh - 32px)}.ad-float.is-open .ad-float-controls{width:74px;padding:8px;align-items:flex-end;flex-direction:column}.ad-menu a{padding:clamp(4px,1.25vh,12px) 5px;line-height:1.25}.ad-toggle{box-sizing:border-box}
 
-<body id="page-top">
-  
-    <!-- BACKGROUND GRID START -->
-    <div class="background-grid height-100 position-fixed">
-        <span class="column height-100"></span>
-        <span class="column height-100"></span>
-        <span class="column height-100"></span>
-        <span class="column height-100 hidden-xs"></span>
-        <span class="column height-100 hidden-xs hidden-sm"></span>
-        <span class="column height-100 hidden-xs hidden-sm"></span>
-    </div>
-    <!-- //BACKGROUND GRID END -->
-    
-    <!-- HEADER START -->
-    <header class="header">
-        <div class="logo text-center">
-            <div class="display-table height-100 width-100">
-                <div class="display-table-cell vertical-align-middle">
-                    <img src="assets/ahImages/logo2026.jpg" alt="">
-                </div>
-                <!-- //.display-table-cell -->
-            </div>
-            <!-- //.display-table -->
-        </div>
-        <!-- //.logo -->
-        
-        <div class="nav-trigger nav-trigger-open">
-            <div class="nav-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <!-- //.nav-toggle -->
-        </div>
-        <!-- //.nav-trigger -->
-    </header>
-    <!-- //HEADER END -->
-    
-    
-    
-    <!-- NAVIGATION START -->
-    <div id="navigation" class="navbar navbar-display-block" role="navigation">
-        <div class="container-fluid display-table height-100 width-100">
-            <div class="nav-wraper display-table-cell width-100">
-                <div class="nav-trigger nav-trigger-close">
-                    <span></span>
-                    <span></span>
-                </div>
-                <!-- //.nav-trigger -->
+body#page-top{padding:0!important;margin:0!important;transform:none!important;filter:none!important;perspective:none!important}
+.wrapper{margin:0!important;padding:0!important;left:auto!important;width:100%!important;max-width:none!important}
+.ad-float{top:18px!important;right:18px!important;left:auto!important;transform:none!important;width:60px;}
+.ad-logo{width:60px;height:56px}.ad-menu{top:0;bottom:auto;transform-origin:top right}.ad-float.is-open .ad-float-controls{width:60px;padding:8px 0 0}.ad-float.is-open .ad-menu{max-height:calc(100dvh - 36px)}
+.ad-float-controls button{margin:0}.ad-toggle span{flex-shrink:0}
+.inner-content .heading{padding-right:78px!important;box-sizing:border-box}
+.film-return{display:block!important;position:static!important;margin:24px 0 0!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important;width:fit-content!important;text-align:left!important;direction:ltr!important}
+.film-return .film-home{display:inline-flex!important;align-items:center!important;gap:12px!important;color:#292a30!important;background:transparent!important;border:0!important;padding:5px 0!important;text-decoration:none!important;font:600 17px/1.5 Arial,Helvetica,sans-serif!important;letter-spacing:0!important;white-space:nowrap;min-height:36px;transform:none!important}
+.film-return .film-home::before,.film-return .film-home::after{display:none!important;content:none!important}.film-home svg{display:block!important;width:28px!important;height:16px!important;flex:0 0 28px!important;transform:none!important}.film-home span{display:inline-block!important;line-height:1.5!important;transform:none!important}.film-home:hover span{text-decoration:underline}
+@media(max-width:991px){.ad-float,.ad-float.is-open{top:12px!important;right:12px!important;width:49px}.ad-logo{width:49px;height:46px}.ad-float-controls{gap:6px}.ad-float.is-open .ad-float-controls{width:49px}.ad-float.is-open .ad-menu{max-height:calc(100dvh - 24px)}.film-return{margin-top:20px!important}}
 
-                <ul class="nav navbar-nav text-center text-small text-uppercase">
-                    <li class="page-scroll"><a href="index.html#home">Home</a></li>
-                    <li class="page-scroll"><a href="index.html#work-experiences">About Me</a></li>
-                    <li class="page-scroll"><a href="index.html#portfolio">Highlights</a></li>
-                    <li class="page-scroll"><a href="index.html#music">Music</a></li>
-                   <!-- <li class="page-scroll"><a href="#writing">Writing</a></li> -->
-                    <li class="page-scroll"><a href="index.html#contact">Contact</a></li>
-                </ul>
+.inner-mobile-photo{display:none!important}
+@media(max-width:767px){
+.wrapper .inner-podcast-row{display:flex!important;flex-direction:column!important;margin:0!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important}
+.wrapper .inner-podcast-row::before,.wrapper .inner-podcast-row::after{display:none!important;content:none!important}
+.wrapper .inner-podcast-row>.inner-content,.wrapper .inner-podcast-row>.inner-photo{float:none!important;position:relative!important;inset:auto!important;width:100%!important;max-width:none!important;height:auto!important;min-height:0!important;max-height:none!important;padding:0!important;transform:none!important}
+.wrapper .inner-podcast-row>.inner-content{order:0}.wrapper .inner-podcast-row>.inner-photo{order:1}
+.wrapper .inner-content .blog-split-content,.wrapper .inner-content .hero-split-intro{position:relative!important;inset:auto!important;transform:none!important;width:100%!important;max-width:none!important;height:auto!important;min-height:0!important;max-height:none!important;overflow:visible!important;margin:0!important;box-sizing:border-box!important}
+.wrapper .inner-content .blog-split-content{padding:26px 20px 24px!important}.wrapper .inner-content .hero-split-intro{padding:0!important}
+.wrapper .inner-photo .blog-img.fix{position:relative!important;inset:auto!important;transform:none!important;width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;background:none!important;margin:0!important;padding:0!important;overflow:visible!important}
+.wrapper .inner-photo .blog-img::before,.wrapper .inner-photo .blog-img::after{display:none!important;content:none!important}
+.wrapper .inner-mobile-photo{display:block!important;width:100%!important;height:auto!important;max-width:100%!important;position:static!important;object-fit:contain!important;margin:0!important}
+}
+</style></head>
+<body id="page-top"><div class="ad-float" id="ad-floating-nav">
+<div class="ad-float-controls">
+<button aria-controls="ad-menu" aria-expanded="false" aria-label="Open menu" class="ad-logo-toggle" type="button"><img alt="Ahmad Damen" class="ad-logo" src="assets/ahImages/logo2026.jpg"/></button>
+<button aria-controls="ad-menu" aria-expanded="false" aria-label="Open menu" class="ad-toggle" type="button"><span></span><span></span><span></span></button>
+</div>
+<nav aria-label="Main navigation" class="ad-menu" id="ad-menu" inert="">
+<a href="index.html#home">Home</a>
+<a href="index.html#work-experiences">About Me</a>
+<a href="index.html#portfolio">Highlights</a>
+<a href="index.html#music">Music</a>
+<a href="index.html#writings">Writing</a>
+<a href="index.html#testimonials">Testimonials</a>
+<a href="index.html#citizen">World Citizen</a>
+<a href="index.html#get-in-touch">Contact Me</a>
+</nav>
+</div>
+<!-- BACKGROUND GRID START -->
+<div class="background-grid height-100 position-fixed">
+<span class="column height-100"></span>
+<span class="column height-100"></span>
+<span class="column height-100"></span>
+<span class="column height-100 hidden-xs"></span>
+<span class="column height-100 hidden-xs hidden-sm"></span>
+<span class="column height-100 hidden-xs hidden-sm"></span>
+</div>
+<!-- //BACKGROUND GRID END -->
+<!-- HEADER START -->
 
-            </div>
-            <!-- //.display-table-cell -->
-        </div>
-        <!-- //.container-fluid -->
-    </div>
-    <!-- //NAVIGATION END -->
-    
-    
-    
-      <!-- WRAPPER START -->
-    <div class="wrapper">
-        
-        <!-- SECTION - HOME START -->
-        <section id="home" class="no-padding-tb width-100">
-            </section>
-            
-            <div class="container-fluid">
-                <div class="row">
+<!-- //HEADER END -->
+<!-- NAVIGATION START -->
 
-                    <div class="col-md-6">
-                        <div class="blog-img fix" style="background-image: url('./assets/ahImages/Projects/host.jpg');">
-                        </div>
-                    </div>
+<!-- //NAVIGATION END -->
+<!-- WRAPPER START -->
+<div class="wrapper">
+<!-- SECTION - HOME START -->
+<section class="no-padding-tb width-100" id="home">
+</section>
+<div class="container-fluid">
+<div class="row inner-podcast-row">
+<div class="col-md-6 inner-photo">
+<div class="blog-img fix" style="background-image: url('./assets/ahImages/Projects/host.jpg');">
+<img alt="Podcast portfolio photograph" class="inner-mobile-photo" src="./assets/ahImages/Projects/host.jpg"/></div>
+</div>
+<div class="col-md-6 inner-content">
+<div class="blog-split-content">
+<div class="hero-split-intro">
 
-                    <div class="col-md-6">
-                        <div class="blog-split-content">
-                            <div class="hero-split-intro">
-                                
-                                <div class="post-panel nav-left">
-                                    <a href="index.html" class="post-back-link w-inline-block">
-                                        <div class="link-v1">Back to Home</div>
-                                    </a>
-                                </div>
-                                <div class="arabic-content" dir="rtl" lang="ar">
-                                    <p class="badge color">بودكاست</p>
-                                    <h1 class="heading">بودكاست بالعربي</h1>
-
-                                    <p class="grey-text"><b><a href="https://www.ambies.com/2026-ambies-nominees" target="_blank" class="ambies-link-clean">القائمة النهائية لجائزة The Ambies - أفضل بودكاست في الأخبار والسياسة</a></b></p>
-
-                                    <p class="grey-text"><b>Webby 2024 - جائزة اختيار الجمهور</b></p>
-
-                                    <p class="grey-text"><b>جائزة Signal لعام 2022 - أفضل تحرير، الجائزة البرونزية</b></p>
-
-                                    <p class="grey-text"><b>القائمة النهائية لجائزة<br>
+<div class="arabic-content" dir="rtl" lang="ar">
+<p class="badge color">بودكاست</p>
+<h1 class="heading">بودكاست بالعربي</h1>
+<p class="grey-text"><b><a class="ambies-link-clean" href="https://www.ambies.com/2026-ambies-nominees" target="_blank">القائمة النهائية لجائزة The Ambies - أفضل بودكاست في الأخبار والسياسة</a></b></p>
+<p class="grey-text"><b>Webby 2024 - جائزة اختيار الجمهور</b></p>
+<p class="grey-text"><b>جائزة Signal لعام 2022 - أفضل تحرير، الجائزة البرونزية</b></p>
+<p class="grey-text"><b>القائمة النهائية لجائزة<br/>
                                     AIB للتميز الإعلامي لعام 2022 - أفضل بودكاست وثائقي</b></p>
-
-                                    <div class="investigative-feature">بودكاست استقصائي: مسرح الجواسيس</div>
-
-                                    <!-- Playlist: مسرح الجواسيس -->
-                                <iframe width="100%" height="450" scrolling="no" frameborder="no" allow="autoplay"
-                                    src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/adamenpods/sets/ziad&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true">
-                                </iframe>
-                                <div style="font-size: 10px; color: #cccccc; line-break: anywhere; word-break: normal; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif; font-weight: 100;">
-                                    <a href="https://soundcloud.com/adamenpods" title="adamenpods" target="_blank" style="color: #cccccc; text-decoration: none;">adamenpods</a> · <a href="https://soundcloud.com/adamenpods/sets/ziad" title="مسرح الجواسيس" target="_blank" style="color: #cccccc; text-decoration: none;">مسرح الجواسيس</a>
-                                </div>
-
-<section class="fusul-section" aria-labelledby="fusul-heading">
-<div class="investigative-feature" id="fusul-heading" role="heading" aria-level="2">بودكاست فصول</div>
+<div class="investigative-feature">بودكاست استقصائي: مسرح الجواسيس</div>
+<!-- Playlist: مسرح الجواسيس -->
+<iframe allow="autoplay" frameborder="no" height="450" scrolling="no" src="https://w.soundcloud.com/player/?url=https%3A//soundcloud.com/adamenpods/sets/ziad&amp;color=%23ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=true&amp;visual=true" width="100%">
+</iframe>
+<div style="font-size: 10px; color: #cccccc; line-break: anywhere; word-break: normal; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif; font-weight: 100;">
+<a href="https://soundcloud.com/adamenpods" style="color: #cccccc; text-decoration: none;" target="_blank" title="adamenpods">adamenpods</a> · <a href="https://soundcloud.com/adamenpods/sets/ziad" style="color: #cccccc; text-decoration: none;" target="_blank" title="مسرح الجواسيس">مسرح الجواسيس</a>
+</div>
+<section aria-labelledby="fusul-heading" class="fusul-section">
+<div aria-level="2" class="investigative-feature" id="fusul-heading" role="heading">بودكاست فصول</div>
 <div class="fusul-list">
 <div class="fusul-episode">
-    <a class="fusul-card" href="https://www.youtube.com/watch?v=o8ExFqfsRYk" data-video="o8ExFqfsRYk" target="_blank" rel="noopener noreferrer" aria-expanded="false" aria-controls="fusul-o8ExFqfsRYk">
-        <span class="fusul-thumb"><img src="https://i.ytimg.com/vi/o8ExFqfsRYk/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="fusul-play" aria-hidden="true">▶</span></span>
-        <span class="fusul-title">يوميات الغرفة المغلقة: جائحة و4 جدران</span>
-    </a>
-    <div class="fusul-player" id="fusul-o8ExFqfsRYk" hidden></div>
+<a aria-controls="fusul-o8ExFqfsRYk" aria-expanded="false" class="fusul-card" data-video="o8ExFqfsRYk" href="https://www.youtube.com/watch?v=o8ExFqfsRYk" rel="noopener noreferrer" target="_blank">
+<span class="fusul-thumb"><img alt="" height="180" loading="lazy" src="https://i.ytimg.com/vi/o8ExFqfsRYk/mqdefault.jpg" width="320"/><span aria-hidden="true" class="fusul-play">▶</span></span>
+<span class="fusul-title">يوميات الغرفة المغلقة: جائحة و4 جدران</span>
+</a>
+<div class="fusul-player" hidden="" id="fusul-o8ExFqfsRYk"></div>
 </div>
 <div class="fusul-episode">
-    <a class="fusul-card" href="https://www.youtube.com/watch?v=0Yyih7GIvYQ" data-video="0Yyih7GIvYQ" target="_blank" rel="noopener noreferrer" aria-expanded="false" aria-controls="fusul-0Yyih7GIvYQ">
-        <span class="fusul-thumb"><img src="https://i.ytimg.com/vi/0Yyih7GIvYQ/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="fusul-play" aria-hidden="true">▶</span></span>
-        <span class="fusul-title">القلعة السوداء: داخل أهم سجن في العالم</span>
-    </a>
-    <div class="fusul-player" id="fusul-0Yyih7GIvYQ" hidden></div>
+<a aria-controls="fusul-0Yyih7GIvYQ" aria-expanded="false" class="fusul-card" data-video="0Yyih7GIvYQ" href="https://www.youtube.com/watch?v=0Yyih7GIvYQ" rel="noopener noreferrer" target="_blank">
+<span class="fusul-thumb"><img alt="" height="180" loading="lazy" src="https://i.ytimg.com/vi/0Yyih7GIvYQ/mqdefault.jpg" width="320"/><span aria-hidden="true" class="fusul-play">▶</span></span>
+<span class="fusul-title">القلعة السوداء: داخل أهم سجن في العالم</span>
+</a>
+<div class="fusul-player" hidden="" id="fusul-0Yyih7GIvYQ"></div>
 </div>
 <div class="fusul-episode">
-    <a class="fusul-card" href="https://www.youtube.com/watch?v=7FwM4kMJAKQ" data-video="7FwM4kMJAKQ" target="_blank" rel="noopener noreferrer" aria-expanded="false" aria-controls="fusul-7FwM4kMJAKQ">
-        <span class="fusul-thumb"><img src="https://i.ytimg.com/vi/7FwM4kMJAKQ/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="fusul-play" aria-hidden="true">▶</span></span>
-        <span class="fusul-title">ناس واو .. ملحمة النجاة جنوب السودان</span>
-    </a>
-    <div class="fusul-player" id="fusul-7FwM4kMJAKQ" hidden></div>
+<a aria-controls="fusul-7FwM4kMJAKQ" aria-expanded="false" class="fusul-card" data-video="7FwM4kMJAKQ" href="https://www.youtube.com/watch?v=7FwM4kMJAKQ" rel="noopener noreferrer" target="_blank">
+<span class="fusul-thumb"><img alt="" height="180" loading="lazy" src="https://i.ytimg.com/vi/7FwM4kMJAKQ/mqdefault.jpg" width="320"/><span aria-hidden="true" class="fusul-play">▶</span></span>
+<span class="fusul-title">ناس واو .. ملحمة النجاة جنوب السودان</span>
+</a>
+<div class="fusul-player" hidden="" id="fusul-7FwM4kMJAKQ"></div>
 </div>
 <div class="fusul-episode">
-    <a class="fusul-card" href="https://www.youtube.com/watch?v=bG-8B9A4XhA" data-video="bG-8B9A4XhA" target="_blank" rel="noopener noreferrer" aria-expanded="false" aria-controls="fusul-bG-8B9A4XhA">
-        <span class="fusul-thumb"><img src="https://i.ytimg.com/vi/bG-8B9A4XhA/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="fusul-play" aria-hidden="true">▶</span></span>
-        <span class="fusul-title">مغربية.. من القطب الجنوبي إلى المريخ</span>
-    </a>
-    <div class="fusul-player" id="fusul-bG-8B9A4XhA" hidden></div>
+<a aria-controls="fusul-bG-8B9A4XhA" aria-expanded="false" class="fusul-card" data-video="bG-8B9A4XhA" href="https://www.youtube.com/watch?v=bG-8B9A4XhA" rel="noopener noreferrer" target="_blank">
+<span class="fusul-thumb"><img alt="" height="180" loading="lazy" src="https://i.ytimg.com/vi/bG-8B9A4XhA/mqdefault.jpg" width="320"/><span aria-hidden="true" class="fusul-play">▶</span></span>
+<span class="fusul-title">مغربية.. من القطب الجنوبي إلى المريخ</span>
+</a>
+<div class="fusul-player" hidden="" id="fusul-bG-8B9A4XhA"></div>
 </div>
 <div class="fusul-episode">
-    <a class="fusul-card" href="https://www.youtube.com/watch?v=aJsNFZBxxOE" data-video="aJsNFZBxxOE" target="_blank" rel="noopener noreferrer" aria-expanded="false" aria-controls="fusul-aJsNFZBxxOE">
-        <span class="fusul-thumb"><img src="https://i.ytimg.com/vi/aJsNFZBxxOE/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="fusul-play" aria-hidden="true">▶</span></span>
-        <span class="fusul-title">في بيتي مدرسة.. هل يتعلم الأطفال أفضل في البيت؟</span>
-    </a>
-    <div class="fusul-player" id="fusul-aJsNFZBxxOE" hidden></div>
+<a aria-controls="fusul-aJsNFZBxxOE" aria-expanded="false" class="fusul-card" data-video="aJsNFZBxxOE" href="https://www.youtube.com/watch?v=aJsNFZBxxOE" rel="noopener noreferrer" target="_blank">
+<span class="fusul-thumb"><img alt="" height="180" loading="lazy" src="https://i.ytimg.com/vi/aJsNFZBxxOE/mqdefault.jpg" width="320"/><span aria-hidden="true" class="fusul-play">▶</span></span>
+<span class="fusul-title">في بيتي مدرسة.. هل يتعلم الأطفال أفضل في البيت؟</span>
+</a>
+<div class="fusul-player" hidden="" id="fusul-aJsNFZBxxOE"></div>
 </div>
 <div class="fusul-episode">
-    <a class="fusul-card" href="https://www.youtube.com/watch?v=Z5Uq2LsyqoU" data-video="Z5Uq2LsyqoU" target="_blank" rel="noopener noreferrer" aria-expanded="false" aria-controls="fusul-Z5Uq2LsyqoU">
-        <span class="fusul-thumb"><img src="https://i.ytimg.com/vi/Z5Uq2LsyqoU/mqdefault.jpg" alt="" loading="lazy" width="320" height="180"><span class="fusul-play" aria-hidden="true">▶</span></span>
-        <span class="fusul-title">بحثاً عن جواز سفر</span>
-    </a>
-    <div class="fusul-player" id="fusul-Z5Uq2LsyqoU" hidden></div>
+<a aria-controls="fusul-Z5Uq2LsyqoU" aria-expanded="false" class="fusul-card" data-video="Z5Uq2LsyqoU" href="https://www.youtube.com/watch?v=Z5Uq2LsyqoU" rel="noopener noreferrer" target="_blank">
+<span class="fusul-thumb"><img alt="" height="180" loading="lazy" src="https://i.ytimg.com/vi/Z5Uq2LsyqoU/mqdefault.jpg" width="320"/><span aria-hidden="true" class="fusul-play">▶</span></span>
+<span class="fusul-title">بحثاً عن جواز سفر</span>
+</a>
+<div class="fusul-player" hidden="" id="fusul-Z5Uq2LsyqoU"></div>
 </div>
 </div>
 </section>
+<hr style="margin: 38px 0 30px 0; border-top: 1px solid #e0e0e0;"/>
+<div class="investigative-feature">من موسيقى الشعوب</div>
+<p class="grey-text">أول بودكاست من نوعه ينظر إلى موسيقى العالم من خلال نظرة الموسيقى العربية، وليست اعتماداً على نموذج الموسيقى الغربي المتمركز ضمن موسيقى الشعوب، فيقدم مادة جديدة ومبتكرة حول موسيقانا العربية ومكانتها ضمن موسيقى العالم.</p>
+<iframe allow="autoplay" frameborder="no" height="300" scrolling="no" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/312077606&amp;color=%23ff5500&amp;auto_play=false&amp;hide_related=false&amp;show_comments=true&amp;show_user=true&amp;show_reposts=false&amp;show_teaser=true&amp;visual=true" width="100%"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/user-220639545" style="color: #cccccc; text-decoration: none;" target="_blank" title="من موسيقى الشعوب">من موسيقى الشعوب</a> · <a href="https://soundcloud.com/user-220639545/sets/jgbzlqci1gab" style="color: #cccccc; text-decoration: none;" target="_blank" title="من موسيقى الشعوب">من موسيقى الشعوب</a></div>
+</div>
+<div class="film-return"><a class="film-home" href="index.html"><svg aria-hidden="true" height="16" viewbox="0 0 28 16" width="28"><path d="M2 8H26" stroke="currentColor" stroke-width="1.6"></path><path d="M2 8L10 3V8Z" fill="currentColor"></path></svg><span>Return to Home</span></a></div></div>
+</div>
+</div>
+</div>
+<!-- //.row -->
+</div>
+<!-- //.container -->
 
-                                    <hr style="margin: 38px 0 30px 0; border-top: 1px solid #e0e0e0;">
-
-                                    <div class="investigative-feature">من موسيقى الشعوب</div>
-                                    <p class="grey-text">أول بودكاست من نوعه ينظر إلى موسيقى العالم من خلال نظرة الموسيقى العربية، وليست اعتماداً على نموذج الموسيقى الغربي المتمركز ضمن موسيقى الشعوب، فيقدم مادة جديدة ومبتكرة حول موسيقانا العربية ومكانتها ضمن موسيقى العالم.</p>
-
-                                    <iframe width="100%" height="300" scrolling="no" frameborder="no" allow="autoplay" src="https://w.soundcloud.com/player/?url=https%3A//api.soundcloud.com/playlists/312077606&color=%23ff5500&auto_play=false&hide_related=false&show_comments=true&show_user=true&show_reposts=false&show_teaser=true&visual=true"></iframe><div style="font-size: 10px; color: #cccccc;line-break: anywhere;word-break: normal;overflow: hidden;white-space: nowrap;text-overflow: ellipsis; font-family: Interstate,Lucida Grande,Lucida Sans Unicode,Lucida Sans,Garuda,Verdana,Tahoma,sans-serif;font-weight: 100;"><a href="https://soundcloud.com/user-220639545" title="من موسيقى الشعوب" target="_blank" style="color: #cccccc; text-decoration: none;">من موسيقى الشعوب</a> · <a href="https://soundcloud.com/user-220639545/sets/jgbzlqci1gab" title="من موسيقى الشعوب" target="_blank" style="color: #cccccc; text-decoration: none;">من موسيقى الشعوب</a></div>
-                                </div>
-                                </div>
-
-                            </div>
-                        </div>
-                    </div>
-                <!-- //.row -->
-            </div>
-            <!-- //.container -->
-            
-        </section>
-        <!-- //SECTION - HOME END -->
-    
-    
-    <!-- Loading jQuery -->
-    <script src="assets/plugins/jquery/jquery.min.js"></script>
-    
-    <!-- Loading Bootstrap JS -->
-    <script src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
-    
-    <!-- Include all js plugins (below) -->
-    <script src="assets/plugins/jpreloader/js/jpreloader.min.js"></script>
-    <script src="assets/plugins/debouncer/debouncer.js"></script>
-    <script src="assets/plugins/easing/jquery.easing.min.js"></script>
-    <script src="assets/plugins/magnific-popup/jquery.magnific-popup.min.js"></script>
-    
-    <!-- Loading Theme JS -->
-    <script src="assets/js/main.js"></script>
-    
+<!-- //SECTION - HOME END -->
+<!-- Loading jQuery -->
+<script src="assets/plugins/jquery/jquery.min.js"></script>
+<!-- Loading Bootstrap JS -->
+<script src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
+<!-- Include all js plugins (below) -->
+<script src="assets/plugins/jpreloader/js/jpreloader.min.js"></script>
+<script src="assets/plugins/debouncer/debouncer.js"></script>
+<script src="assets/plugins/easing/jquery.easing.min.js"></script>
+<script src="assets/plugins/magnific-popup/jquery.magnific-popup.min.js"></script>
+<!-- Loading Theme JS -->
+<script src="assets/js/main.js"></script>
 <script>
 (function () {
     var active = null;
@@ -347,6 +323,5 @@
     });
 })();
 </script>
-</body>
-
+</div><script>(function(){const root=document.getElementById('ad-floating-nav'),menu=root.querySelector('nav'),buttons=root.querySelectorAll('button');function set(open){root.classList.toggle('is-open',open);menu.toggleAttribute('inert',!open);buttons.forEach(b=>{b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'Close menu':'Open menu')})}buttons.forEach(b=>b.addEventListener('click',()=>set(!root.classList.contains('is-open'))));document.addEventListener('click',e=>{if(!root.contains(e.target))set(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();</script></body>
 </html>

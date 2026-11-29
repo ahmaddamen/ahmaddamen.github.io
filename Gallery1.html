@@ -1,321 +1,191 @@
-<!doctype html>
-<html lang="zxx"> 
+<!DOCTYPE html>
 
+<html lang="zxx">
 <head>
-    <meta charset="utf-8">
-    <title>Ahmad Damen - Gallery</title>
-    <meta name="description" content="Ahmad Damen - Gallery"/>
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-
-    <!-- Loading Bootstrap CSS -->
-    <link href="assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css">
-
-    <!-- Favicon -->
-    <link rel="shortcut icon" href="assets/images/favicon.ico"> 
-    
-    <!-- Loading Font Icons -->
-    <link href="assets/plugins/ionicons/css/ionicons.min.css" rel="stylesheet" type="text/css">
-    
-    <!-- Include all css plugins (below), or include individual files as needed -->
-    <link href="assets/plugins/jpreloader/css/jpreloader.css" rel="stylesheet" type="text/css">
-    <link href="assets/plugins/magnific-popup/magnific-popup.css" rel="stylesheet" type="text/css">
-    
-    <!-- Main CSS -->
-    <link href="assets/css/styles.css" rel="stylesheet" type="text/css">
-    <link href="assets/css/responsive.css" rel="stylesheet" type="text/css">
-    <link href="assets/css/font-awesome.min.css" rel="stylesheet" type="text/css">
-    
-    <!-- Modernizr JS for IE8 support of HTML5 elements and media queries -->
-    <!--[if lt IE 8]>
+<meta charset="utf-8"/>
+<title>Ahmad Damen - Gallery</title>
+<meta content="Ahmad Damen - Gallery" name="description"/>
+<meta content="width=device-width, initial-scale=1, shrink-to-fit=no" name="viewport"/>
+<meta content="IE=edge" http-equiv="X-UA-Compatible"/>
+<!-- Loading Bootstrap CSS -->
+<link href="assets/plugins/bootstrap/css/bootstrap.min.css" rel="stylesheet" type="text/css"/>
+<!-- Favicon -->
+<link href="assets/images/favicon.ico" rel="shortcut icon"/>
+<!-- Loading Font Icons -->
+<link href="assets/plugins/ionicons/css/ionicons.min.css" rel="stylesheet" type="text/css"/>
+<!-- Include all css plugins (below), or include individual files as needed -->
+<link href="assets/plugins/jpreloader/css/jpreloader.css" rel="stylesheet" type="text/css"/>
+<link href="assets/plugins/magnific-popup/magnific-popup.css" rel="stylesheet" type="text/css"/>
+<!-- Main CSS -->
+<link href="assets/css/styles.css" rel="stylesheet" type="text/css"/>
+<link href="assets/css/responsive.css" rel="stylesheet" type="text/css"/>
+<link href="assets/css/font-awesome.min.css" rel="stylesheet" type="text/css"/>
+<!-- Modernizr JS for IE8 support of HTML5 elements and media queries -->
+<!--[if lt IE 8]>
     <script src="assets/plugins/modernizr/modernizr.min.js"></script>
     <![endif]-->
-</head>
+<style id="standard-inner-navigation">
+        .ad-float { position: fixed; top: 18px; left: 18px; z-index: 10000; width: 60px; color: white; }
+        .ad-float-controls { display: flex; flex-direction: column; align-items: center; gap: 8px; }
+        .ad-logo { display: block; width: 60px; height: 56px; object-fit: cover; object-position: center; border: 1px solid rgba(255,255,255,.42); border-radius: 3px; box-shadow: 0 2px 12px #0003; }
+        .ad-logo-toggle { display: block; padding: 0; border: 0; background: transparent; cursor: pointer; }
+        .ad-logo-toggle:focus-visible { outline: 2px solid #f0a34a; outline-offset: 3px; }
+        .ad-toggle { display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 5px; width: 44px; height: 44px; padding: 8px; background: rgba(17,17,17,.72); border: 1px solid #ffffff38; border-radius: 4px; cursor: pointer; }
+        .ad-toggle span { display: block; width: 23px; height: 2px; background: white; transition: transform .2s, opacity .2s; }
+        .ad-float.is-open .ad-toggle span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+        .ad-float.is-open .ad-toggle span:nth-child(2) { opacity: 0; }
+        .ad-float.is-open .ad-toggle span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+        .ad-menu { position: absolute; top: 0; left: 0; width: min(310px, calc(100vw - 32px)); padding: 76px 20px 22px; overflow: auto; max-height: calc(100vh - 36px); border-radius: 5px; background: #141414; box-shadow: 0 12px 38px #0005; isolation: isolate; transform-origin: top left; opacity: 0; transform: scale(.22,.16); visibility: hidden; pointer-events: none; transition: transform .25s ease, opacity .2s ease, visibility .25s; }
+        .ad-menu::before { content: ''; position: absolute; inset: 0; background: url('assets/ahImages/logo2026.jpg') center top / cover no-repeat; opacity: .34; z-index: -2; }
+        .ad-menu::after { content: ''; position: absolute; inset: 0; background: linear-gradient(180deg, #1113, #111b 65%, #111e); z-index: -1; }
+        .ad-float.is-open .ad-menu { transform: scale(1); opacity: 1; visibility: visible; pointer-events: auto; }
+        .ad-float-controls { position: relative; z-index: 1; }
+        .ad-float.is-open .ad-float-controls { flex-direction: row; align-items: flex-start; width: min(310px, calc(100vw - 32px)); justify-content: flex-end; padding: 10px; pointer-events: none; }
+        .ad-float.is-open .ad-toggle { pointer-events: auto; }
+        .ad-float.is-open .ad-logo-toggle { display: none; }
+        .ad-menu a { display: flex; justify-content: space-between; align-items: center; color: #fff !important; text-decoration: none !important; font: inherit; font-size: 17px; font-weight: 600; text-transform: uppercase; letter-spacing: .035em; padding: 15px 5px; border-bottom: 1px solid #ffffff40; }
+        .ad-menu a::after { content: '→'; color: #f0a34a; }
+        .ad-menu a:hover, .ad-menu a:focus-visible { background: #ffffff18; }
+        .ad-toggle:focus-visible, .ad-menu a:focus-visible { outline: 2px solid #f0a34a; outline-offset: 2px; }
+        @media (prefers-reduced-motion: reduce) { .ad-menu, .ad-toggle span { transition: none; } }
+.ad-float{left:auto;right:6.6vw;top:64%;width:74px;transform:translateY(-50%);font-family:Arial,sans-serif;z-index:10001}
+.ad-logo{width:74px;height:70px}.ad-toggle span{flex:0 0 2px;margin:0}.ad-menu{left:auto;right:0;top:auto;bottom:0;transform-origin:bottom right;box-sizing:border-box}.ad-float.is-open{top:max(16px,calc((100dvh - 460px)/2));transform:none}.ad-float.is-open .ad-menu{top:0;bottom:auto;padding:58px 20px 16px;max-height:calc(100dvh - 32px)}.ad-float.is-open .ad-float-controls{width:74px;padding:8px;align-items:flex-end;flex-direction:column}.ad-menu a{padding:clamp(4px,1.25vh,12px) 5px;line-height:1.25}.ad-toggle{box-sizing:border-box}
 
-<body id="page-top">
-  
-    <!-- BACKGROUND GRID START -->
-    <div class="background-grid height-100 position-fixed">
-        <span class="column height-100"></span>
-        <span class="column height-100"></span>
-        <span class="column height-100"></span>
-        <span class="column height-100 hidden-xs"></span>
-        <span class="column height-100 hidden-xs hidden-sm"></span>
-        <span class="column height-100 hidden-xs hidden-sm"></span>
-    </div>
-    <!-- //BACKGROUND GRID END -->
-    
-    <!-- HEADER START -->
-    <header class="header">
-        <div class="logo text-center">
-            <div class="display-table height-100 width-100">
-                <div class="display-table-cell vertical-align-middle">
-                    <img src="assets/ahImages/logo2026.jpg" alt="">
-                </div>
-                <!-- //.display-table-cell -->
-            </div>
-            <!-- //.display-table -->
-        </div>
-        <!-- //.logo -->
-        
-        <div class="nav-trigger nav-trigger-open">
-            <div class="nav-toggle">
-                <span></span>
-                <span></span>
-                <span></span>
-            </div>
-            <!-- //.nav-toggle -->
-        </div>
-        <!-- //.nav-trigger -->
-    </header>
-    <!-- //HEADER END -->
-    
-    
-    
-    <!-- NAVIGATION START -->
-    <div id="navigation" class="navbar navbar-display-block" role="navigation">
-        <div class="container-fluid display-table height-100 width-100">
-            <div class="nav-wraper display-table-cell width-100">
-                <div class="nav-trigger nav-trigger-close">
-                    <span></span>
-                    <span></span>
-                </div>
-                <!-- //.nav-trigger -->
+body#page-top{padding:0!important;margin:0!important;transform:none!important;filter:none!important;perspective:none!important}
+.wrapper{margin:0!important;padding:0!important;left:auto!important;width:100%!important;max-width:none!important}
+.ad-float{top:18px!important;right:18px!important;left:auto!important;transform:none!important;width:60px;}
+.ad-logo{width:60px;height:56px}.ad-menu{top:0;bottom:auto;transform-origin:top right}.ad-float.is-open .ad-float-controls{width:60px;padding:8px 0 0}.ad-float.is-open .ad-menu{max-height:calc(100dvh - 36px)}
+.ad-float-controls button{margin:0}.ad-toggle span{flex-shrink:0}
+.inner-content .heading{padding-right:78px!important;box-sizing:border-box}
+.film-return{display:block!important;position:static!important;margin:24px 0 0!important;padding:0!important;background:transparent!important;border:0!important;box-shadow:none!important;width:fit-content!important;text-align:left!important;direction:ltr!important}
+.film-return .film-home{display:inline-flex!important;align-items:center!important;gap:12px!important;color:#292a30!important;background:transparent!important;border:0!important;padding:5px 0!important;text-decoration:none!important;font:600 17px/1.5 Arial,Helvetica,sans-serif!important;letter-spacing:0!important;white-space:nowrap;min-height:36px;transform:none!important}
+.film-return .film-home::before,.film-return .film-home::after{display:none!important;content:none!important}.film-home svg{display:block!important;width:28px!important;height:16px!important;flex:0 0 28px!important;transform:none!important}.film-home span{display:inline-block!important;line-height:1.5!important;transform:none!important}.film-home:hover span{text-decoration:underline}
+@media(max-width:991px){.ad-float,.ad-float.is-open{top:12px!important;right:12px!important;width:49px}.ad-logo{width:49px;height:46px}.ad-float-controls{gap:6px}.ad-float.is-open .ad-float-controls{width:49px}.ad-float.is-open .ad-menu{max-height:calc(100dvh - 24px)}.film-return{margin-top:20px!important}}
 
-                <ul class="nav navbar-nav text-center text-small text-uppercase">
-                    <li class="page-scroll"><a href="index.html#home">Home</a></li>
-                    <li class="page-scroll"><a href="index.html#work-experiences">About Me</a></li>
-                    <li class="page-scroll"><a href="index.html#portfolio">Highlights</a></li>
-                    <li class="page-scroll"><a href="index.html#music">Music</a></li>
-                   <!-- <li class="page-scroll"><a href="#writing">Writing</a></li> -->
-                    <li class="page-scroll"><a href="index.html#contact">Contact</a></li>
-                </ul>
-
-            </div>
-            <!-- //.display-table-cell -->
-        </div>
-        <!-- //.container-fluid -->
-    </div>
-    <!-- //NAVIGATION END -->
-    
-    
-    
-    <!-- WRAPPER START -->
-    <div class="wrapper">
-        
-        <!-- SECTION - HOME START -->
-        <section id="home" class="no-padding-tb width-100">
-            
-            <div class="container-fluid">
-                <div class="row">
-
-
-                    <div class="col-md-12">
-                        <div class="blog-split-content">
-                            <div class="hero-split-intro">
-                                
-                                <div class="post-panel nav-left">
-                                    <a href="index.html" class="post-back-link w-inline-block">
-                                        <div class="link-v1">Back to Home</div>
-                                    </a>
-                                    <div class="post-date"></div>
-                                </div>
-                                <p class="badge color">Screenings / Festivals</a>
-                                <h1 class="heading">The Red Stone (2012)</h1>
-
-                                <!-- Grid row -->
-                                <div class="gallery" id="gallery">
-
-                                  <!-- Grid column -->
-                                  <div class="mb-3 pics animation all 2">
-                                    <img class="img-fluid" src="./assets/ahImages/Screenings/R1.jpg" alt="Card image cap">
-                                  </div>
-                                  <!-- Grid column -->
-
-                                  <!-- Grid column -->
-                                  <div class="mb-3 pics animation all 1">
-                                    <img class="img-fluid" src="./assets/ahImages/Screenings/R2.jpg" alt="Card image cap">
-                                  </div>
-                                  <!-- Grid column -->
-
-                                  <!-- Grid column -->
-                                  <div class="mb-3 pics animation all 1">
-                                    <img class="img-fluid" src="./assets/ahImages/Screenings/R3.jpg" alt="Card image cap">
-                                  </div>
-                                  <!-- Grid column -->
-
-                                  <!-- Grid column -->
-                                  <div class="mb-3 pics animation all 2">
-                                    <img class="img-fluid" src="./assets/ahImages/Screenings/R4.jpg" alt="Card image cap">
-                                  </div>
-                                  <!-- Grid column -->
-
-                                  <!-- Grid column -->
-                                  <div class="mb-3 pics animation all 2">
-                                    <img class="img-fluid" src="./assets/ahImages/Screenings/R5.jpg" alt="Card image cap">
-                                  </div>
-                                  <!-- Grid column -->
-
-                                  <!-- Grid column -->
-                                  <div class="mb-3 pics animation all 1">
-                                    <img class="img-fluid" src="./assets/ahImages/Screenings/R6.jpg" alt="Card image cap">
-                                  </div>
-                                  <!-- Grid column -->
-                                    
-                                    <!-- Grid column -->
-                                  <div class="mb-3 pics animation all 1">
-                                    <img class="img-fluid" src="./assets/ahImages/Screenings/R11.jpg" alt="Card image cap">
-                                  </div>
-                                  <!-- Grid column -->
-                                    
-                                    <!-- Grid column -->
-                                  <div class="mb-3 pics animation all 1">
-                                    <img class="img-fluid" src="./assets/ahImages/Screenings/R8.jpg" alt="Card image cap">
-                                  </div>
-                                  <!-- Grid column -->
-                                    
-                                     <!-- Grid column -->
-                                  <div class="mb-3 pics animation all 1">
-                                    <img class="img-fluid" src="./assets/ahImages/Screenings/R9.jpg" alt="Card image cap">
-                                  </div>
-                                  <!-- Grid column -->
-                                    
-                                </div>
-                                <!-- Grid row -->
-                                    
-                                <div>
-                                    <br/><br/>
-                            
-                                <a href="Redstone.html" class="button link-button w-inline-block">
-                                <div class="line-button-text">The Red Stone Page</div><div class="color-hover left"></div>
-                                 <!--  <div class="line-button-text">GO TO PORTFOLIO</div><div class="color-hover left"></div>-->
-                                </a>
-                                
-                            
-                            <a href="Gallery3.html" class="button link-button w-inline-block">
-                                <div class="line-button-text">Behind the Scenes</div><div class="color-hover left"></div>
-                                 <!--  <div class="line-button-text">GO TO PORTFOLIO</div><div class="color-hover left"></div>-->
-                                </a>
-                                    
-                            <a href="Gallery2.html" class="button link-button w-inline-block">
-                                <div class="line-button-text">In The News</div><div class="color-hover left"></div>
-                                 <!--  <div class="line-button-text">GO TO PORTFOLIO</div><div class="color-hover left"></div>-->
-                                </a>
-                                
-                                </div>
-
-                                <h1></h1>
-
-                                <h1 class="heading" id="FP">Forbidden Pilgrimage (2014)</h1>
-
-                                <!-- Grid row -->
-                                <div class="gallery" id="gallery">
-
-                                  <!-- Grid column -->
-                                  <div class="mb-3 pics animation all 2">
-                                    <img class="img-fluid" src="./assets/ahImages/Screenings/F1.jpg" alt="Card image cap">
-                                  </div>
-                                  <!-- Grid column -->
-
-                                  <!-- Grid column -->
-                                  <div class="mb-3 pics animation all 1">
-                                    <img class="img-fluid" src="./assets/ahImages/Screenings/F2.jpg" alt="Card image cap">
-                                  </div>
-                                  <!-- Grid column -->
-
-                                  <!-- Grid column -->
-                                  <div class="mb-3 pics animation all 1">
-                                    <img class="img-fluid" src="./assets/ahImages/Screenings/F3.jpg" alt="Card image cap">
-                                  </div>
-                                  <!-- Grid column -->
-
-                                  <!-- Grid column -->
-                                  <div class="mb-3 pics animation all 2">
-                                    <img class="img-fluid" src="./assets/ahImages/Screenings/F4.jpg" alt="Card image cap">
-                                  </div>
-                                  <!-- Grid column -->
-
-                                  <!-- Grid column -->
-                                  <div class="mb-3 pics animation all 2">
-                                    <img class="img-fluid" src="./assets/ahImages/Screenings/F5.jpg" alt="Card image cap">
-                                  </div>
-                                  <!-- Grid column -->
-
-                                  <!-- Grid column -->
-                                  <div class="mb-3 pics animation all 1">
-                                    <img class="img-fluid" src="./assets/ahImages/Screenings/F6.jpg" alt="Card image cap">
-                                  </div>
-                                  <!-- Grid column -->
-                                    
-                                    <!-- Grid column -->
-                                  <div class="mb-3 pics animation all 1">
-                                    <img class="img-fluid" src="./assets/ahImages/Screenings/F17.jpg" alt="Card image cap">
-                                  </div>
-                                  <!-- Grid column -->
-                                    
-                                    <!-- Grid column -->
-                                  <div class="mb-3 pics animation all 1">
-                                    <img class="img-fluid" src="./assets/ahImages/Screenings/F8.jpg" alt="Card image cap">
-                                  </div>
-                                  <!-- Grid column -->
-                                    
-                                     <!-- Grid column -->
-                                  <div class="mb-3 pics animation all 1">
-                                    <img class="img-fluid" src="./assets/ahImages/Screenings/F9.jpg" alt="Card image cap">
-                                  </div>
-                                  <!-- Grid column -->
-                                    
-                                </div>
-                                <!-- Grid row -->
-                                    
-                                <div>
-                                    <br/><br/>
-                            
-                                <a href="ForbiddenP.html" class="button link-button w-inline-block">
-                                <div class="line-button-text">Forbidden Pilgrimage Page</div><div class="color-hover left"></div>
-                                 <!--  <div class="line-button-text">GO TO PORTFOLIO</div><div class="color-hover left"></div>-->
-                                </a>
-                                    
-                             <a href="Gallery3.html" class="button link-button w-inline-block">
-                                <div class="line-button-text">Behind the Scenes</div><div class="color-hover left"></div>
-                                 <!--  <div class="line-button-text">GO TO PORTFOLIO</div><div class="color-hover left"></div>-->
-                                </a>
-                                    
-                            <a href="Gallery2.html" class="button link-button w-inline-block">
-                                <div class="line-button-text">In The News</div><div class="color-hover left"></div>
-                                 <!--  <div class="line-button-text">GO TO PORTFOLIO</div><div class="color-hover left"></div>-->
-                                </a>
-                                
-                            
-                            </div>
-                    
-                </div>
-                <!-- //.row -->
-                        </div>
-            <!-- //.container -->
-                    </div></div>
-        </section>
-        <!-- //SECTION - HOME END -->
-
-    </div>
-    <!-- //WRAPPER END -->
-    
-    
-    <!-- Loading jQuery -->
-    <script src="assets/plugins/jquery/jquery.min.js"></script>
-    
-    <!-- Loading Bootstrap JS -->
-    <script src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
-    
-    <!-- Include all js plugins (below) -->
-    <script src="assets/plugins/jpreloader/js/jpreloader.min.js"></script>
-    <script src="assets/plugins/debouncer/debouncer.js"></script>
-    <script src="assets/plugins/easing/jquery.easing.min.js"></script>
-    <script src="assets/plugins/magnific-popup/jquery.magnific-popup.min.js"></script>
-    
-    <!-- Loading Theme JS -->
-    <script src="assets/js/main.js"></script>
-    
-</body>
-
+/* Anchor the floating controls to the right edge of the actual content. */
+body#page-top{opacity:1!important;visibility:visible!important;overflow-x:hidden!important}
+body#page-top>.wrapper{opacity:1!important;visibility:visible!important;transform:none!important;position:relative!important;top:auto!important}
+body#page-top>.background-grid{left:0!important;right:0!important;width:100%!important}
+#home .blog-split-content,#home .hero-split-intro{opacity:1!important;visibility:visible!important}
+#home .hero-split-intro{position:relative!important;transform:none!important;top:auto!important;left:auto!important;height:auto!important}
+#home .blog-split-content{height:auto!important;min-height:0!important;overflow:visible!important}
+#home .ad-heading-row{display:flex;align-items:flex-start;gap:20px;position:relative;margin-bottom:18px}
+#home .ad-heading-row .heading{flex:1;min-width:0;padding-right:0!important;margin-bottom:0!important}
+.ad-heading-anchor{flex:0 0 60px;height:104px;display:block}
+#ad-floating-nav{top:var(--nav-top,18px)!important;right:var(--nav-right,18px)!important;left:auto!important;transform:none!important}
+#ad-floating-nav.is-open{top:var(--nav-open-top,18px)!important}
+#ad-floating-nav .ad-menu{right:0;left:auto;top:0;bottom:auto;transform-origin:top right}
+#ad-floating-nav.is-open .ad-menu{max-height:calc(100dvh - var(--nav-open-top,18px) - 12px)}
+.ad-mobile-main-photo{display:none!important}
+@media(min-width:992px){#home .ad-gallery-content .hero-split-intro{max-width:1200px;margin-left:auto!important;margin-right:auto!important;width:100%!important}}
+@media(max-width:991px){
+ #ad-floating-nav,#ad-floating-nav.is-open{top:12px!important;right:12px!important}
+ #home .ad-heading-row{gap:10px;min-height:94px}
+ .ad-heading-anchor{flex-basis:49px;height:94px}
+ #home .ad-reorder-row{display:flex!important;flex-direction:column!important;margin-left:0!important;margin-right:0!important}
+ #home .ad-reorder-row>.ad-copy-col{order:0;width:100%!important;float:none!important;padding:0!important}
+ #home .ad-reorder-row>.ad-photo-col{order:1;width:100%!important;float:none!important;padding:0!important;position:relative!important;height:auto!important}
+ #home .ad-reorder-row .blog-split-content{padding:28px 20px 26px!important;width:100%!important;margin:0!important}
+ #home .ad-reorder-row .hero-split-intro{width:100%!important;margin:0!important;padding:0!important}
+ #home .ad-reorder-row .blog-img{background:none!important;position:relative!important;inset:auto!important;width:100%!important;height:auto!important;min-height:0!important;max-height:none!important;margin:0!important;padding:0!important;transform:none!important}
+ #home .ad-mobile-main-photo{display:block!important;width:100%!important;height:auto!important;max-width:100%!important;object-fit:contain}
+}
+</style>
+<style id="exhibition-design">
+#home .ad-gallery-content{padding:35px clamp(18px,5vw,88px) 55px!important;background:#f5f3ef!important}
+#home .ad-gallery-content .hero-split-intro{max-width:1540px!important;width:100%!important;padding:0!important;margin:auto!important}
+#home .ad-gallery-content .ad-gallery-section{margin:0 0 44px!important}
+#home .ad-gallery-content .ad-heading-row{align-items:center;min-height:100px;margin:0 0 8px!important}
+#home .ad-gallery-content .heading{color:#252525!important}
+.exhibition-meta{font:14px/1.5 Arial,sans-serif;color:#64605a;margin:0 0 20px;padding-bottom:12px;border-bottom:1px solid #d5d0c9;display:flex;justify-content:space-between;gap:12px}
+#home .ad-gallery-content .ad-photo-grid{display:grid!important;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;column-count:auto;align-items:start}
+#home .ad-gallery-content .ad-gallery-tile{display:flex!important;flex-direction:column;aspect-ratio:auto!important;min-height:0!important;grid-column:auto!important;grid-row:auto!important;width:100%!important;margin:0!important;padding:10px!important;border:1px solid #dedad3!important;background:#fff!important;border-radius:0!important;box-shadow:0 3px 12px #30291e0a;cursor:zoom-in;overflow:hidden;text-align:left}
+.exhibition-frame{display:grid;place-items:center;aspect-ratio:4/3;width:100%;background:#eae7e1;overflow:hidden}
+#home .ad-gallery-content .ad-gallery-tile img{display:block!important;position:static!important;width:100%!important;height:100%!important;object-fit:contain!important;padding:0!important;max-width:100%!important;pointer-events:none;transition:none!important;transform:none!important}
+body.gallery-press .exhibition-frame{aspect-ratio:4/5;background:#eeece7}
+#home .ad-gallery-content .ad-gallery-tile::after{display:none!important}
+.exhibition-label{display:flex;align-items:center;justify-content:space-between;width:100%;padding:12px 3px 2px;font:600 14px/1.4 Arial,sans-serif;color:#34312d;gap:8px}
+.exhibition-label span:last-child{color:#655b4e;font-weight:400}.ad-gallery-tile:hover{border-color:#a98451!important}.ad-gallery-tile:focus-visible{outline:3px solid #a98451;outline-offset:3px}
+#home .ad-gallery-content .ad-gallery-links{margin-top:20px!important;gap:14px!important}
+#home .ad-gallery-content .ad-gallery-links a{background:#fff;border:1px solid #d5d0c9;border-radius:0;padding:12px 16px;color:#292723}
+.ex-viewer{position:fixed;inset:0;margin:auto;border:0;padding:0;width:min(1180px,94vw);height:min(850px,92dvh);max-width:none;max-height:none;background:#f8f7f4;color:#242424;box-shadow:0 20px 80px #0006;font-family:Arial,sans-serif;overflow:hidden;border-radius:12px;z-index:20000}
+.ex-viewer:not([open]){display:none}.ex-viewer::backdrop{background:#151515c9}
+.ex-shell{height:100%;display:grid;grid-template-rows:auto minmax(0,1fr) auto;box-sizing:border-box}
+.ex-head{display:flex;justify-content:space-between;align-items:center;padding:13px 20px;border-bottom:1px solid #ddd8d0;gap:10px}.ex-title{font-weight:700;font-size:16px}.ex-count{font-size:13px;color:#666;margin-left:10px}
+.ex-viewer button{font:600 15px/1.2 Arial,sans-serif;border:1px solid #d3cec5;background:#fff;color:#262626;cursor:pointer;border-radius:6px;padding:11px 14px;min-height:44px;box-sizing:border-box;white-space:nowrap}.ex-viewer button:hover{background:#eee8df}.ex-viewer button:focus-visible{outline:3px solid #a98451;outline-offset:2px}.ex-viewer button:disabled{opacity:.4;cursor:default}
+.ex-main{min-height:0;display:grid;grid-template-columns:minmax(0,1fr) 180px;background:#e7e4de}
+.ex-stage{overflow:auto;min-width:0;min-height:0;overscroll-behavior:contain;padding:20px;box-sizing:border-box;touch-action:pan-x pan-y;cursor:zoom-in}.ex-canvas{min-width:100%;min-height:100%;width:max-content;display:flex;align-items:center;justify-content:center}.ex-picture{display:block;max-width:none!important;max-height:none!important;height:auto!important;flex:none;user-select:none;-webkit-user-drag:none;pointer-events:none}.ex-stage.zoomed{cursor:zoom-out}
+.ex-tools{background:#f8f7f4;border-left:1px solid #d3cec5;padding:22px 14px;display:flex;flex-direction:column;justify-content:center;gap:12px;min-width:0}.ex-tools strong{font-size:17px}.ex-tools p{font:13px/1.5 Arial;color:#67635e;margin:0}.ex-zoom-pair{display:grid;grid-template-columns:1fr 1fr;gap:8px}.ex-zoom-pair button{font-size:28px;min-height:54px;padding:6px}.ex-zoom-readout{font:600 15px Arial;text-align:center}.ex-tools .ex-enlarge{background:#242424;color:white;border-color:#242424;white-space:normal}.ex-tools .ex-enlarge:hover{background:#48433c}.ex-footer{display:flex;justify-content:space-between;align-items:center;padding:12px 20px;border-top:1px solid #ddd8d0;gap:10px}.ex-footer span{font:13px Arial;color:#666;text-align:center}
+@media(max-width:991px){#home .ad-gallery-content .ad-photo-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}#home .ad-gallery-content{padding:22px 15px 40px!important}.ex-viewer{width:96vw;height:94dvh}.ex-main{grid-template-columns:1fr;grid-template-rows:minmax(0,1fr) auto}.ex-tools{border-left:0;border-top:1px solid #d3cec5;padding:10px;display:grid;grid-template-columns:1fr auto 1fr;gap:8px;align-items:center}.ex-tools strong,.ex-tools p{display:none}.ex-zoom-pair{grid-column:1;grid-row:1}.ex-zoom-readout{grid-column:2;grid-row:1}.ex-tools .ex-reset{grid-column:3;grid-row:1}.ex-tools .ex-enlarge{grid-column:1/-1;grid-row:2}.ex-stage{padding:10px}.ex-head,.ex-footer{padding:10px}.ex-footer span{display:none}.ex-viewer button{font-size:14px}.ex-zoom-pair button{font-size:24px;min-height:44px}.exhibition-label{font-size:12px}.exhibition-label span:last-child{font-size:11px}}
+</style><style id="full-screen-viewer">
+.ex-viewer{width:100vw!important;height:100vh!important;height:100dvh!important;max-width:100vw!important;max-height:100dvh!important;margin:0!important;border-radius:0!important;box-shadow:none!important;inset:0!important;box-sizing:border-box}
+.ex-stage{padding:8px!important}.ex-canvas{align-items:center;justify-content:center;min-height:100%;height:max-content}.ex-main{grid-template-columns:minmax(0,1fr) 160px}
+@media(max-width:991px){.ex-main{grid-template-columns:minmax(0,1fr);grid-template-rows:minmax(0,1fr) auto}.ex-tools{padding:6px;gap:5px}.ex-head,.ex-footer{padding:6px 10px}.ex-stage{padding:4px!important}}
+</style><style id="gallery-final-controls">
+#home .ad-gallery-content .ad-gallery-links{display:flex!important;flex-wrap:wrap!important;align-items:stretch!important;gap:12px 18px!important;margin:28px 0 0!important;padding:0!important;width:100%!important}
+#home .ad-gallery-content .ad-gallery-links>a{display:inline-flex!important;align-items:center!important;justify-content:flex-start!important;box-sizing:border-box!important;position:relative!important;float:none!important;width:auto!important;min-width:0!important;max-width:100%!important;height:auto!important;min-height:48px!important;margin:0!important;padding:10px 14px!important;border:0!important;border-left:5px solid #f0a34a!important;border-radius:0!important;background:transparent!important;color:#292a30!important;font-family:Oswald,'Arial Narrow',Arial,sans-serif!important;font-size:18px!important;font-weight:600!important;line-height:1.4!important;letter-spacing:0!important;text-transform:uppercase!important;text-decoration:none!important;white-space:normal!important;overflow-wrap:normal!important;box-shadow:none!important}
+#home .ad-gallery-content .ad-gallery-links>a:hover,#home .ad-gallery-content .ad-gallery-links>a:focus-visible{background:#f0a34a25!important}
+@media(max-width:767px){#home .ad-gallery-content .ad-gallery-links{display:grid!important;grid-template-columns:minmax(0,1fr)!important;gap:9px!important}#home .ad-gallery-content .ad-gallery-links>a{width:100%!important;font-size:16px!important;min-height:46px!important}}
+.ex-canvas{align-items:center!important}.gallery-press .ex-canvas{align-items:flex-start!important}.ex-zoom-readout{min-width:94px}.ex-zoom-pair button{touch-action:manipulation}
+</style></head>
+<body id="page-top"><div class="ad-float" id="ad-floating-nav">
+<div class="ad-float-controls">
+<button aria-controls="ad-menu" aria-expanded="false" aria-label="Open menu" class="ad-logo-toggle" type="button"><img alt="Ahmad Damen" class="ad-logo" src="assets/ahImages/logo2026.jpg"/></button>
+<button aria-controls="ad-menu" aria-expanded="false" aria-label="Open menu" class="ad-toggle" type="button"><span></span><span></span><span></span></button>
+</div>
+<nav aria-label="Main navigation" class="ad-menu" id="ad-menu" inert="">
+<a href="index.html#home">Home</a>
+<a href="index.html#work-experiences">About Me</a>
+<a href="index.html#portfolio">Highlights</a>
+<a href="index.html#music">Music</a>
+<a href="index.html#writings">Writing</a>
+<a href="index.html#testimonials">Testimonials</a>
+<a href="index.html#citizen">World Citizen</a>
+<a href="index.html#get-in-touch">Contact Me</a>
+</nav>
+</div>
+<!-- BACKGROUND GRID START -->
+<div class="background-grid height-100 position-fixed">
+<span class="column height-100"></span>
+<span class="column height-100"></span>
+<span class="column height-100"></span>
+<span class="column height-100 hidden-xs"></span>
+<span class="column height-100 hidden-xs hidden-sm"></span>
+<span class="column height-100 hidden-xs hidden-sm"></span>
+</div>
+<!-- //BACKGROUND GRID END -->
+<!-- HEADER START -->
+<!-- //HEADER END -->
+<!-- NAVIGATION START -->
+<!-- //NAVIGATION END -->
+<!-- WRAPPER START -->
+<div class="wrapper">
+<!-- SECTION - HOME START -->
+<section class="no-padding-tb width-100" id="home">
+<div class="container-fluid">
+<div class="row">
+<div class="col-md-12">
+<div class="blog-split-content ad-gallery-content">
+<div class="hero-split-intro"><p class="badge color">Screenings / Festivals</p><section class="ad-gallery-section"><div class="ad-heading-row"><h1 class="heading">The Red Stone (2012)</h1><span aria-hidden="true" class="ad-heading-anchor"></span></div><div class="exhibition-meta"><span>9 images</span><span>Click any image to explore</span></div><div class="ad-photo-grid"><button aria-label="View The Red Stone (2012): image 1" class="ad-gallery-tile" type="button"><div class="exhibition-frame"><img alt="The Red Stone (2012): image 1" draggable="false" loading="lazy" src="./assets/ahImages/Screenings/R1.jpg"/></div><div class="exhibition-label"><span>01</span><span>View image +</span></div></button><button aria-label="View The Red Stone (2012): image 2" class="ad-gallery-tile" type="button"><div class="exhibition-frame"><img alt="The Red Stone (2012): image 2" draggable="false" loading="lazy" src="./assets/ahImages/Screenings/R2.jpg"/></div><div class="exhibition-label"><span>02</span><span>View image +</span></div></button><button aria-label="View The Red Stone (2012): image 3" class="ad-gallery-tile" type="button"><div class="exhibition-frame"><img alt="The Red Stone (2012): image 3" draggable="false" loading="lazy" src="./assets/ahImages/Screenings/R3.jpg"/></div><div class="exhibition-label"><span>03</span><span>View image +</span></div></button><button aria-label="View The Red Stone (2012): image 4" class="ad-gallery-tile" type="button"><div class="exhibition-frame"><img alt="The Red Stone (2012): image 4" draggable="false" loading="lazy" src="./assets/ahImages/Screenings/R4.jpg"/></div><div class="exhibition-label"><span>04</span><span>View image +</span></div></button><button aria-label="View The Red Stone (2012): image 5" class="ad-gallery-tile" type="button"><div class="exhibition-frame"><img alt="The Red Stone (2012): image 5" draggable="false" loading="lazy" src="./assets/ahImages/Screenings/R5.jpg"/></div><div class="exhibition-label"><span>05</span><span>View image +</span></div></button><button aria-label="View The Red Stone (2012): image 6" class="ad-gallery-tile" type="button"><div class="exhibition-frame"><img alt="The Red Stone (2012): image 6" draggable="false" loading="lazy" src="./assets/ahImages/Screenings/R6.jpg"/></div><div class="exhibition-label"><span>06</span><span>View image +</span></div></button><button aria-label="View The Red Stone (2012): image 7" class="ad-gallery-tile" type="button"><div class="exhibition-frame"><img alt="The Red Stone (2012): image 7" draggable="false" loading="lazy" src="./assets/ahImages/Screenings/R11.jpg"/></div><div class="exhibition-label"><span>07</span><span>View image +</span></div></button><button aria-label="View The Red Stone (2012): image 8" class="ad-gallery-tile" type="button"><div class="exhibition-frame"><img alt="The Red Stone (2012): image 8" draggable="false" loading="lazy" src="./assets/ahImages/Screenings/R8.jpg"/></div><div class="exhibition-label"><span>08</span><span>View image +</span></div></button><button aria-label="View The Red Stone (2012): image 9" class="ad-gallery-tile" type="button"><div class="exhibition-frame"><img alt="The Red Stone (2012): image 9" draggable="false" loading="lazy" src="./assets/ahImages/Screenings/R9.jpg"/></div><div class="exhibition-label"><span>09</span><span>View image +</span></div></button></div><div class="ad-gallery-links"><a href="Redstone.html">The Red Stone Page</a><a href="Gallery3.html">Behind the Scenes</a><a href="Gallery2.html">In The News</a></div></section><section class="ad-gallery-section"><h1 class="heading" id="FP">Forbidden Pilgrimage (2014)</h1><div class="exhibition-meta"><span>9 images</span><span>Click any image to explore</span></div><div class="ad-photo-grid"><button aria-label="View Forbidden Pilgrimage (2014): image 1" class="ad-gallery-tile" type="button"><div class="exhibition-frame"><img alt="Forbidden Pilgrimage (2014): image 1" draggable="false" loading="lazy" src="./assets/ahImages/Screenings/F1.jpg"/></div><div class="exhibition-label"><span>01</span><span>View image +</span></div></button><button aria-label="View Forbidden Pilgrimage (2014): image 2" class="ad-gallery-tile" type="button"><div class="exhibition-frame"><img alt="Forbidden Pilgrimage (2014): image 2" draggable="false" loading="lazy" src="./assets/ahImages/Screenings/F2.jpg"/></div><div class="exhibition-label"><span>02</span><span>View image +</span></div></button><button aria-label="View Forbidden Pilgrimage (2014): image 3" class="ad-gallery-tile" type="button"><div class="exhibition-frame"><img alt="Forbidden Pilgrimage (2014): image 3" draggable="false" loading="lazy" src="./assets/ahImages/Screenings/F3.jpg"/></div><div class="exhibition-label"><span>03</span><span>View image +</span></div></button><button aria-label="View Forbidden Pilgrimage (2014): image 4" class="ad-gallery-tile" type="button"><div class="exhibition-frame"><img alt="Forbidden Pilgrimage (2014): image 4" draggable="false" loading="lazy" src="./assets/ahImages/Screenings/F4.jpg"/></div><div class="exhibition-label"><span>04</span><span>View image +</span></div></button><button aria-label="View Forbidden Pilgrimage (2014): image 5" class="ad-gallery-tile" type="button"><div class="exhibition-frame"><img alt="Forbidden Pilgrimage (2014): image 5" draggable="false" loading="lazy" src="./assets/ahImages/Screenings/F5.jpg"/></div><div class="exhibition-label"><span>05</span><span>View image +</span></div></button><button aria-label="View Forbidden Pilgrimage (2014): image 6" class="ad-gallery-tile" type="button"><div class="exhibition-frame"><img alt="Forbidden Pilgrimage (2014): image 6" draggable="false" loading="lazy" src="./assets/ahImages/Screenings/F6.jpg"/></div><div class="exhibition-label"><span>06</span><span>View image +</span></div></button><button aria-label="View Forbidden Pilgrimage (2014): image 7" class="ad-gallery-tile" type="button"><div class="exhibition-frame"><img alt="Forbidden Pilgrimage (2014): image 7" draggable="false" loading="lazy" src="./assets/ahImages/Screenings/F17.jpg"/></div><div class="exhibition-label"><span>07</span><span>View image +</span></div></button><button aria-label="View Forbidden Pilgrimage (2014): image 8" class="ad-gallery-tile" type="button"><div class="exhibition-frame"><img alt="Forbidden Pilgrimage (2014): image 8" draggable="false" loading="lazy" src="./assets/ahImages/Screenings/F8.jpg"/></div><div class="exhibition-label"><span>08</span><span>View image +</span></div></button><button aria-label="View Forbidden Pilgrimage (2014): image 9" class="ad-gallery-tile" type="button"><div class="exhibition-frame"><img alt="Forbidden Pilgrimage (2014): image 9" draggable="false" loading="lazy" src="./assets/ahImages/Screenings/F9.jpg"/></div><div class="exhibition-label"><span>09</span><span>View image +</span></div></button></div><div class="ad-gallery-links"><a href="ForbiddenP.html">Forbidden Pilgrimage Page</a><a href="Gallery3.html">Behind the Scenes</a><a href="Gallery2.html">In The News</a></div></section><div class="film-return"><a class="film-home" href="index.html"><svg aria-hidden="true" height="16" viewbox="0 0 28 16" width="28"><path d="M2 8H26" stroke="currentColor" stroke-width="1.6"></path><path d="M2 8L10 3V8Z" fill="currentColor"></path></svg><span>Return to Home</span></a></div></div>
+<!-- //.row -->
+</div>
+<!-- //.container -->
+</div></div>
+</div></section>
+<!-- //SECTION - HOME END -->
+</div>
+<!-- //WRAPPER END -->
+<!-- Loading jQuery -->
+<script src="assets/plugins/jquery/jquery.min.js"></script>
+<!-- Loading Bootstrap JS -->
+<script src="assets/plugins/bootstrap/js/bootstrap.min.js"></script>
+<!-- Include all js plugins (below) -->
+<script src="assets/plugins/jpreloader/js/jpreloader.min.js"></script>
+<script src="assets/plugins/debouncer/debouncer.js"></script>
+<script src="assets/plugins/easing/jquery.easing.min.js"></script>
+<script src="assets/plugins/magnific-popup/jquery.magnific-popup.min.js"></script>
+<!-- Loading Theme JS -->
+<script src="assets/js/main.js"></script>
+<script>(function(){const root=document.getElementById('ad-floating-nav'),menu=root.querySelector('nav'),buttons=root.querySelectorAll('button');function set(open){root.classList.toggle('is-open',open);menu.toggleAttribute('inert',!open);buttons.forEach(b=>{b.setAttribute('aria-expanded',String(open));b.setAttribute('aria-label',open?'Close menu':'Open menu')})}buttons.forEach(b=>b.addEventListener('click',()=>set(!root.classList.contains('is-open'))));document.addEventListener('click',e=>{if(!root.contains(e.target))set(false)});document.addEventListener('keydown',e=>{if(e.key==='Escape')set(false)});})();
+(function(){const nav=document.getElementById('ad-floating-nav'),a=document.querySelector('.ad-heading-anchor');if(!nav||!a)return;function place(){if(innerWidth<992)return;const r=a.getBoundingClientRect(),top=Math.max(12,Math.min(r.top,innerHeight-115));nav.style.setProperty('--nav-top',top+'px');nav.style.setProperty('--nav-right',Math.max(12,document.documentElement.clientWidth-r.right)+'px');nav.style.setProperty('--nav-open-top',Math.max(12,Math.min(top,innerHeight-460))+'px')}place();addEventListener('resize',place);addEventListener('scroll',place,{passive:true});addEventListener('load',place);if(document.fonts)document.fonts.ready.then(place);if(window.ResizeObserver)new ResizeObserver(place).observe(a);})();</script><dialog aria-label="Image viewer" class="ex-viewer"><div class="ex-shell"><div class="ex-head"><div><span class="ex-title"></span><span aria-live="polite" class="ex-count"></span></div><button class="ex-close" type="button">✕ Close</button></div><div class="ex-main"><div aria-label="Image, click to enlarge; scroll to explore" class="ex-stage" tabindex="0"><div class="ex-canvas"><img alt="" class="ex-picture" draggable="false"/></div></div><aside aria-label="Zoom controls" class="ex-tools"><strong>Explore image</strong><div class="ex-zoom-pair"><button aria-label="Zoom out" class="ex-minus" type="button">−</button><button aria-label="Zoom in" class="ex-plus" type="button">+</button></div><div aria-live="polite" class="ex-zoom-readout">Fit</div><button class="ex-enlarge" type="button">Enlarge image</button><button class="ex-reset" type="button">Fit to screen</button><p>Click the image to enlarge it. Scroll to explore details.</p></aside></div><div class="ex-footer"><button class="ex-prev" type="button">← Previous</button><span>Click image to zoom · Esc to close</span><button class="ex-next" type="button">Next →</button></div></div></dialog><script>(()=>{const d=document.querySelector('.ex-viewer'),s=d.querySelector('.ex-stage'),p=d.querySelector('.ex-picture'),tiles=[...document.querySelectorAll('.ad-gallery-tile')],q=x=>d.querySelector(x);let i=0,z=1,base=0,opener=null;function size(reset=false,point=null){if(!p.naturalWidth||!p.naturalHeight)return;const c=getComputedStyle(s),w=s.clientWidth-parseFloat(c.paddingLeft)-parseFloat(c.paddingRight),h=s.clientHeight-parseFloat(c.paddingTop)-parseFloat(c.paddingBottom);base=Math.max(1,Math.min(w,h*p.naturalWidth/p.naturalHeight));const old=p.getBoundingClientRect(),fx=point?(point.clientX-old.left)/old.width:.5,fy=point?(point.clientY-old.top)/old.height:.5;p.style.width=Math.round(base*z)+'px';s.classList.toggle('zoomed',z>1);q('.ex-zoom-readout').textContent=z===1?'Fit':Math.round(z*100)+'% of initial';q('.ex-minus').disabled=z<=0.25;q('.ex-plus').disabled=z>=8;q('.ex-enlarge').textContent=z<=1?'Enlarge image':'Enlarge further';if(reset){s.scrollTop=0;s.scrollLeft=0}else if(point){const r=p.getBoundingClientRect();s.scrollLeft+=r.left+fx*r.width-point.clientX;s.scrollTop+=r.top+fy*r.height-point.clientY}}function zoom(n,pt){z=Math.max(0.25,Math.min(8,n));size(z===1,pt)}function show(n){i=(n+tiles.length)%tiles.length;z=1;base=0;const t=tiles[i],im=t.querySelector('img');q('.ex-title').textContent=t.closest('.ad-gallery-section').querySelector('h1').textContent;q('.ex-count').textContent=(i+1)+' / '+tiles.length;p.alt=im.alt;p.style.width='0px';p.src=im.src;if(p.complete)size(true);s.scrollTop=0;s.scrollLeft=0}p.addEventListener('load',()=>size(true));tiles.forEach((t,n)=>t.addEventListener('click',()=>{opener=t;d.showModal();document.documentElement.style.overflow='hidden';show(n);q('.ex-close').focus()}));q('.ex-close').onclick=()=>d.close();q('.ex-prev').onclick=()=>show(i-1);q('.ex-next').onclick=()=>show(i+1);q('.ex-plus').onclick=()=>zoom(z*1.5);q('.ex-minus').onclick=()=>zoom(z/1.5);q('.ex-reset').onclick=()=>zoom(1);q('.ex-enlarge').onclick=()=>zoom(z<=1?Math.min(8,Math.max(2,(s.clientWidth-40)/base)):z*1.5);s.addEventListener('click',e=>{const r=p.getBoundingClientRect();if(e.clientX>=r.left&&e.clientX<=r.right&&e.clientY>=r.top&&e.clientY<=r.bottom)zoom(z<=1?2:1,e)});d.addEventListener('close',()=>{document.documentElement.style.overflow='';p.removeAttribute('src');opener?.focus()});d.addEventListener('keydown',e=>{if(e.key==='+'||e.key==='='){e.preventDefault();zoom(z*1.5)}if(e.key==='-'){e.preventDefault();zoom(z/1.5)}if(z===1&&e.key==='ArrowLeft')show(i-1);if(z===1&&e.key==='ArrowRight')show(i+1)});window.addEventListener('resize',()=>{if(d.open)size(true)});document.addEventListener('contextmenu',e=>{if(e.target.closest('.ad-photo-grid,.ex-viewer'))e.preventDefault()});document.addEventListener('dragstart',e=>{if(e.target.closest('.ad-photo-grid,.ex-viewer'))e.preventDefault()})})();</script></body>
 </html>
